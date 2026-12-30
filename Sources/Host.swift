@@ -52,7 +52,7 @@ struct PxlQuietHost {
         app.activate(ignoringOtherApps:true)
         while true {
             let alert=NSAlert()
-            alert.messageText="PxlQuiet 0.5.1"
+            alert.messageText="PxlQuiet 0.5.2"
             alert.informativeText="Protezione automatica: \(rules.count) regole locali in Apple Mail.\n\n\(restartGuidance)\n\nIspettore facoltativo: analizza un file .eml o .html che scegli tu, senza connessioni o modifica del messaggio. Solo se scegli Registra viene salvato un conteggio locale per il report di 30 giorni. Rilevamenti stimati, non eventi di blocco. I messaggi firmati o cifrati riconosciuti non vengono analizzati."
             alert.addButton(withTitle:"Analizza file…")
             alert.addButton(withTitle:"Report 30 giorni")
