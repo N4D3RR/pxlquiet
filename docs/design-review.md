@@ -33,3 +33,7 @@
 - Apple encoder: https://developer.apple.com/documentation/mailkit/memessageencoder
 - Apple Mail Privacy Protection and background content download: https://support.apple.com/en-euro/guide/mail/mlhlp1205/mac
 - Upstream tracker list attribution: Sources/THIRD_PARTY_LICENSES.txt
+
+## Phase 3 implementation outcome
+
+The optional path is a user-selected read-only .eml/.html file inspector. It analyzes supported decoded HTML from a bounded MIME message without returning or storing body, sender, subject or URLs. The parser refuses recognized signed/encrypted MIME, ambiguous multiple HTML bodies, attachments, unsupported transfer encodings/charsets, malformed input and size/depth limits. It does not claim complete MIME coverage. The host app alone obtains read-only access to explicitly selected files; the content-blocker extension remains unchanged. This provides a useful detection report without enabling a Message Security handler. Future automatic integration remains a separate go/no-go decision.

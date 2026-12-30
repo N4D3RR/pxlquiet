@@ -1,0 +1,7 @@
+MIME-Version: 1.0
+From: PxlQuiet demo <demo@example.invalid>
+To: demo@example.invalid
+Subject: Synthetic demo
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Demo locale</p><img src="https://github.com/notifications/beacon/demo"><img src="https://unknown.example/pixel" width="1" height="1"><img src="https://example.invalid/logo.png" width="80" height="80"></body></html>
