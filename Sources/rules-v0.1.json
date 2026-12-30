@@ -1,0 +1,134 @@
+[
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*list-manage\\.com/track/open\\.php([?].*)?$",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*mailtrack\\.io/trace/mail/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*sendgrid\\.net/wf/open([/?].*)?$",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://track\\.customer\\.io/open/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://t\\.sidekickopen\\.com/s1t/o/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://track\\.mixmax\\.com/api/track/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://tracking\\.yesware\\.com/t/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*mandrillapp\\.com/track/open\\.php([?].*)?$",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*mailgun\\.org/o/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://open\\.pstmrk\\.it/",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*constantcontact\\.com/email/track",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9-]+\\.)*hubspotemail\\.net/[a-z0-9_-]+/open",
+      "resource-type": [
+        "image"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  }
+]

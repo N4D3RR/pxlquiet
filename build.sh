@@ -16,12 +16,16 @@ cp Sources/Extension.plist "$EXT/Contents/Info.plist"
 cp Sources/rules.json "$EXT/Contents/Resources/rules.json"
 cp LICENSE "$APP/Contents/Resources/LICENSE.txt"
 cp LICENSE "$EXT/Contents/Resources/LICENSE.txt"
+cp Sources/THIRD_PARTY_LICENSES.txt "$EXT/Contents/Resources/"
+cp Sources/THIRD_PARTY_LICENSES.txt "$APP/Contents/Resources/"
+cp Sources/catalog.json "$APP/Contents/Resources/"
 "$SWIFT" -swift-version 5 -parse-as-library -sdk "$SDK" -target arm64-apple-macos14.0 -module-name PxlQuietHost Sources/Host.swift -framework AppKit -o "$APP/Contents/MacOS/PxlQuiet"
 # Link the extension with the Foundation entry point, rather than a standalone app main.
 cp Sources/ExtensionMain.swift build/main.swift
 "$SWIFT" -swift-version 5 -sdk "$SDK" -target arm64-apple-macos14.0 -module-name PxlQuietBlocker Sources/Blocker.swift build/main.swift -framework Foundation -framework MailKit -Xlinker -e -Xlinker _NSExtensionMain -o "$EXT/Contents/MacOS/PxlQuietBlocker"
 "$SWIFT" -swift-version 5 -sdk "$SDK" -target arm64-apple-macos14.0 Tests/CompileRules.swift -framework WebKit -o build/compile-rules
 python3 -B Tests/test_rules.py
+python3 -B Tests/test_expanded.py
 build/compile-rules Sources/rules.json build/rule-test
 plutil -lint "$APP/Contents/Info.plist" "$EXT/Contents/Info.plist" Sources/Sandbox.entitlements
 codesign --force --sign - --entitlements Sources/Sandbox.entitlements "$EXT"

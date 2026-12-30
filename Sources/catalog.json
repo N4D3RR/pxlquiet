@@ -1,0 +1,1962 @@
+[
+  {
+    "vendor": "1&1",
+    "host": "oc.ionos.com",
+    "path": "/?utm_rid=",
+    "ruleIndex": 12,
+    "syntheticURL": "https://oc.ionos.com/?utm_rid=synthetic"
+  },
+  {
+    "vendor": "1&1",
+    "host": "t.ionos.com",
+    "path": "/oms_p/",
+    "ruleIndex": 13,
+    "syntheticURL": "https://t.ionos.com/oms_p/synthetic"
+  },
+  {
+    "vendor": "365offers.trade",
+    "host": "trk.365offers.trade",
+    "path": "",
+    "ruleIndex": 14,
+    "syntheticURL": "https://trk.365offers.trade/"
+  },
+  {
+    "vendor": "activecore",
+    "host": "h-cast.jp",
+    "path": "/mail_open",
+    "ruleIndex": 15,
+    "syntheticURL": "https://h-cast.jp/mail_open"
+  },
+  {
+    "vendor": "ADAC",
+    "host": "mailing.adac.de",
+    "path": "/tr/",
+    "ruleIndex": 16,
+    "syntheticURL": "https://mailing.adac.de/tr/synthetic"
+  },
+  {
+    "vendor": "Adobe",
+    "host": "t.info.adobesystems.com",
+    "path": "",
+    "ruleIndex": 17,
+    "syntheticURL": "https://t.info.adobesystems.com/"
+  },
+  {
+    "vendor": "Adobe",
+    "host": "postoffice.adobe.com",
+    "path": "/po-server/link/open",
+    "ruleIndex": 18,
+    "syntheticURL": "https://postoffice.adobe.com/po-server/link/open"
+  },
+  {
+    "vendor": "AgileCRM",
+    "host": "agle2.me",
+    "path": "/open",
+    "ruleIndex": 19,
+    "syntheticURL": "https://agle2.me/open"
+  },
+  {
+    "vendor": "Agoda",
+    "host": "xml.agoda.com",
+    "path": "/EmailTracking/api/emailtracking/Open",
+    "ruleIndex": 20,
+    "syntheticURL": "https://xml.agoda.com/EmailTracking/api/emailtracking/Open"
+  },
+  {
+    "vendor": "Air Miles",
+    "host": "email.airmiles.ca",
+    "path": "/O",
+    "ruleIndex": 21,
+    "syntheticURL": "https://email.airmiles.ca/O"
+  },
+  {
+    "vendor": "Aislelabs",
+    "host": "app.aislelabs.com",
+    "path": "/o/emailv3/emailv3onepixel.jsp",
+    "ruleIndex": 22,
+    "syntheticURL": "https://app.aislelabs.com/o/emailv3/emailv3onepixel.jsp"
+  },
+  {
+    "vendor": "Alaska Airlines",
+    "host": "click.points-mail.com",
+    "path": "/open",
+    "ruleIndex": 23,
+    "syntheticURL": "https://click.points-mail.com/open"
+  },
+  {
+    "vendor": "Alaska Airlines",
+    "host": "sjv.io",
+    "path": "/i/",
+    "ruleIndex": 24,
+    "syntheticURL": "https://sjv.io/i/synthetic"
+  },
+  {
+    "vendor": "Alaska Airlines",
+    "host": "gqco.net",
+    "path": "/i/",
+    "ruleIndex": 25,
+    "syntheticURL": "https://gqco.net/i/synthetic"
+  },
+  {
+    "vendor": "Alibaba",
+    "host": "ae.mmstat.com",
+    "path": "/ae.edm.edm_open",
+    "ruleIndex": 26,
+    "syntheticURL": "https://ae.mmstat.com/ae.edm.edm_open"
+  },
+  {
+    "vendor": "All Nippon Airways",
+    "host": "amc.ana.co.jp",
+    "path": "/bin/checker",
+    "ruleIndex": 27,
+    "syntheticURL": "https://amc.ana.co.jp/bin/checker"
+  },
+  {
+    "vendor": "Amazon SES",
+    "host": "awstrack.me",
+    "path": "/I0/",
+    "ruleIndex": 28,
+    "syntheticURL": "https://awstrack.me/I0/synthetic"
+  },
+  {
+    "vendor": "Amazon SES",
+    "host": "amazonappservices.com",
+    "path": "/trk",
+    "ruleIndex": 29,
+    "syntheticURL": "https://amazonappservices.com/trk"
+  },
+  {
+    "vendor": "Amazon SES",
+    "host": "amazonappservices.com",
+    "path": "/r/",
+    "ruleIndex": 30,
+    "syntheticURL": "https://amazonappservices.com/r/synthetic"
+  },
+  {
+    "vendor": "Amazon SES",
+    "host": "awscloud.com",
+    "path": "/trk",
+    "ruleIndex": 31,
+    "syntheticURL": "https://awscloud.com/trk"
+  },
+  {
+    "vendor": "Amobee",
+    "host": "d.turn.com",
+    "path": "/r/",
+    "ruleIndex": 32,
+    "syntheticURL": "https://d.turn.com/r/synthetic"
+  },
+  {
+    "vendor": "Apo.com",
+    "host": "info.apo.com",
+    "path": "/op/",
+    "ruleIndex": 33,
+    "syntheticURL": "https://info.apo.com/op/synthetic"
+  },
+  {
+    "vendor": "Apple",
+    "host": "apple.com",
+    "path": "/report/2/its_mail_sf",
+    "ruleIndex": 34,
+    "syntheticURL": "https://apple.com/report/2/its_mail_sf"
+  },
+  {
+    "vendor": "Appriver",
+    "host": "appriver.com",
+    "path": "/e1t/o/",
+    "ruleIndex": 35,
+    "syntheticURL": "https://appriver.com/e1t/o/synthetic"
+  },
+  {
+    "vendor": "Asana",
+    "host": "app.asana.com",
+    "path": "/-/open",
+    "ruleIndex": 36,
+    "syntheticURL": "https://app.asana.com/-/open"
+  },
+  {
+    "vendor": "Ashby",
+    "host": "app.ashbyhq.com",
+    "path": "/api/beacon/email-read/",
+    "ruleIndex": 37,
+    "syntheticURL": "https://app.ashbyhq.com/api/beacon/email-read/synthetic"
+  },
+  {
+    "vendor": "Atlassian",
+    "host": "i.trellomail.com",
+    "path": "/e/eo",
+    "ruleIndex": 38,
+    "syntheticURL": "https://i.trellomail.com/e/eo"
+  },
+  {
+    "vendor": "Atlassian",
+    "host": "bitbucket.org",
+    "path": "/account/notifications/mark-read/",
+    "ruleIndex": 39,
+    "syntheticURL": "https://bitbucket.org/account/notifications/mark-read/synthetic"
+  },
+  {
+    "vendor": "AT&T",
+    "host": "clicks.att.com",
+    "path": "/OCT/eTrac?EMAIL_ID=",
+    "ruleIndex": 40,
+    "syntheticURL": "https://clicks.att.com/OCT/eTrac?EMAIL_ID=synthetic"
+  },
+  {
+    "vendor": "AutoAlert",
+    "host": "dealer.autoalert.com",
+    "path": "/email/tracking/open",
+    "ruleIndex": 41,
+    "syntheticURL": "https://dealer.autoalert.com/email/tracking/open"
+  },
+  {
+    "vendor": "AutoAlert",
+    "host": "fzlnk.com",
+    "path": "/AutoAlertEmailHandler.ashx",
+    "ruleIndex": 42,
+    "syntheticURL": "https://fzlnk.com/AutoAlertEmailHandler.ashx"
+  },
+  {
+    "vendor": "AWeber",
+    "host": "openrate.aweber.com",
+    "path": "",
+    "ruleIndex": 43,
+    "syntheticURL": "https://openrate.aweber.com/"
+  },
+  {
+    "vendor": "Backpack Internet",
+    "host": "app.bentonow.com",
+    "path": "/ahoy/messages/",
+    "ruleIndex": 44,
+    "syntheticURL": "https://app.bentonow.com/ahoy/messages/synthetic"
+  },
+  {
+    "vendor": "Backpack Internet",
+    "host": "track.bentonow.com",
+    "path": "/tracking/emails/",
+    "ruleIndex": 45,
+    "syntheticURL": "https://track.bentonow.com/tracking/emails/synthetic"
+  },
+  {
+    "vendor": "Bazaarvoice",
+    "host": "bazaarvoice.com",
+    "path": "/a.gif",
+    "ruleIndex": 46,
+    "syntheticURL": "https://bazaarvoice.com/a.gif"
+  },
+  {
+    "vendor": "Benchmark Email",
+    "host": "bmetrack.com",
+    "path": "/c/o",
+    "ruleIndex": 47,
+    "syntheticURL": "https://bmetrack.com/c/o"
+  },
+  {
+    "vendor": "Blackbaud",
+    "host": "support.planetary.org",
+    "path": "/site/PixelServer",
+    "ruleIndex": 48,
+    "syntheticURL": "https://support.planetary.org/site/PixelServer"
+  },
+  {
+    "vendor": "Blueshift.com",
+    "host": "getblueshift.com",
+    "path": "/track",
+    "ruleIndex": 49,
+    "syntheticURL": "https://getblueshift.com/track"
+  },
+  {
+    "vendor": "British Airways",
+    "host": "britishairways.com",
+    "path": "/cms/global/assets/images/global/email_images/structural/primary1px.gif",
+    "ruleIndex": 50,
+    "syntheticURL": "https://britishairways.com/cms/global/assets/images/global/email_images/structural/primary1px.gif"
+  },
+  {
+    "vendor": "Boomerang",
+    "host": "mailstat.us",
+    "path": "/tr",
+    "ruleIndex": 51,
+    "syntheticURL": "https://mailstat.us/tr"
+  },
+  {
+    "vendor": "Boots",
+    "host": "boots.com",
+    "path": "/rts/open.aspx",
+    "ruleIndex": 52,
+    "syntheticURL": "https://boots.com/rts/open.aspx"
+  },
+  {
+    "vendor": "Boxbe",
+    "host": "boxbe.com",
+    "path": "/stfopen",
+    "ruleIndex": 53,
+    "syntheticURL": "https://boxbe.com/stfopen"
+  },
+  {
+    "vendor": "Browserstack",
+    "host": "browserstack.com",
+    "path": "/images/mail/track-open",
+    "ruleIndex": 54,
+    "syntheticURL": "https://browserstack.com/images/mail/track-open"
+  },
+  {
+    "vendor": "Campaigner",
+    "host": "trk.cp20.com",
+    "path": "/open/",
+    "ruleIndex": 55,
+    "syntheticURL": "https://trk.cp20.com/open/synthetic"
+  },
+  {
+    "vendor": "ChurnZero",
+    "host": "t.churnzero.net",
+    "path": "/ss/o/",
+    "ruleIndex": 56,
+    "syntheticURL": "https://t.churnzero.net/ss/o/synthetic"
+  },
+  {
+    "vendor": "CircleCI",
+    "host": "email.circleci.com",
+    "path": "/o/",
+    "ruleIndex": 57,
+    "syntheticURL": "https://email.circleci.com/o/synthetic"
+  },
+  {
+    "vendor": "Cirrus Insight",
+    "host": "tracking.cirrusinsight.com",
+    "path": "",
+    "ruleIndex": 58,
+    "syntheticURL": "https://tracking.cirrusinsight.com/"
+  },
+  {
+    "vendor": "CLICKBOTPROTECTION",
+    "host": "inthemoon.com",
+    "path": "/r2.php",
+    "ruleIndex": 59,
+    "syntheticURL": "https://inthemoon.com/r2.php"
+  },
+  {
+    "vendor": "ClickMeter",
+    "host": "pixel.watch",
+    "path": "/",
+    "ruleIndex": 60,
+    "syntheticURL": "https://pixel.watch/synthetic"
+  },
+  {
+    "vendor": "Clio",
+    "host": "app.clio.com",
+    "path": "/tracking_pixel",
+    "ruleIndex": 61,
+    "syntheticURL": "https://app.clio.com/tracking_pixel"
+  },
+  {
+    "vendor": "Close",
+    "host": "close.io",
+    "path": "/email_opened",
+    "ruleIndex": 62,
+    "syntheticURL": "https://close.io/email_opened"
+  },
+  {
+    "vendor": "Close",
+    "host": "close.com",
+    "path": "/email_opened",
+    "ruleIndex": 63,
+    "syntheticURL": "https://close.com/email_opened"
+  },
+  {
+    "vendor": "cloudHQ",
+    "host": "cloudhq.io",
+    "path": "/mail_track",
+    "ruleIndex": 64,
+    "syntheticURL": "https://cloudhq.io/mail_track"
+  },
+  {
+    "vendor": "Coda",
+    "host": "coda.io",
+    "path": "/logging/ping",
+    "ruleIndex": 65,
+    "syntheticURL": "https://coda.io/logging/ping"
+  },
+  {
+    "vendor": "CommissionSoup",
+    "host": "cstrk.net",
+    "path": "/imp.aspx?l=",
+    "ruleIndex": 66,
+    "syntheticURL": "https://cstrk.net/imp.aspx?l=synthetic"
+  },
+  {
+    "vendor": "ConneQuityMailer",
+    "host": "connequitymailer.com",
+    "path": "/open/",
+    "ruleIndex": 67,
+    "syntheticURL": "https://connequitymailer.com/open/synthetic"
+  },
+  {
+    "vendor": "Conrad",
+    "host": "aktuell.conrad.de",
+    "path": "/g.html",
+    "ruleIndex": 68,
+    "syntheticURL": "https://aktuell.conrad.de/g.html"
+  },
+  {
+    "vendor": "Constant Contact",
+    "host": "rs6.net",
+    "path": "/on.jsp",
+    "ruleIndex": 69,
+    "syntheticURL": "https://rs6.net/on.jsp"
+  },
+  {
+    "vendor": "ContactMonkey",
+    "host": "contactmonkey.com",
+    "path": "/api/v1/tracker",
+    "ruleIndex": 70,
+    "syntheticURL": "https://contactmonkey.com/api/v1/tracker"
+  },
+  {
+    "vendor": "ConvertKit",
+    "host": "convertkit-mail.com",
+    "path": "/o/",
+    "ruleIndex": 71,
+    "syntheticURL": "https://convertkit-mail.com/o/synthetic"
+  },
+  {
+    "vendor": "ConvertKit",
+    "host": "open.convertkit-mail2.com",
+    "path": "/",
+    "ruleIndex": 72,
+    "syntheticURL": "https://open.convertkit-mail2.com/synthetic"
+  },
+  {
+    "vendor": "Copper",
+    "host": "prosperworks.com",
+    "path": "/tp/t",
+    "ruleIndex": 73,
+    "syntheticURL": "https://prosperworks.com/tp/t"
+  },
+  {
+    "vendor": "Creditmantri.com",
+    "host": "mailer.creditmantri.com",
+    "path": "/t/",
+    "ruleIndex": 74,
+    "syntheticURL": "https://mailer.creditmantri.com/t/synthetic"
+  },
+  {
+    "vendor": "Critical Impact",
+    "host": "portal.criticalimpact.com",
+    "path": "/c2/",
+    "ruleIndex": 75,
+    "syntheticURL": "https://portal.criticalimpact.com/c2/synthetic"
+  },
+  {
+    "vendor": "Cuenote",
+    "host": "cuenote.jp",
+    "path": "/c/",
+    "ruleIndex": 76,
+    "syntheticURL": "https://cuenote.jp/c/synthetic"
+  },
+  {
+    "vendor": "Customer.io",
+    "host": "customeriomail.com",
+    "path": "/e/o",
+    "ruleIndex": 77,
+    "syntheticURL": "https://customeriomail.com/e/o"
+  },
+  {
+    "vendor": "Customer.io",
+    "host": "track.customer.io",
+    "path": "/e/o",
+    "ruleIndex": 78,
+    "syntheticURL": "https://track.customer.io/e/o"
+  },
+  {
+    "vendor": "CustomerRings",
+    "host": "c-rings.net",
+    "path": "/Mail/Gif/",
+    "ruleIndex": 79,
+    "syntheticURL": "https://c-rings.net/Mail/Gif/synthetic"
+  },
+  {
+    "vendor": "Cyberimpact",
+    "host": "app.cyberimpact.com",
+    "path": "/footer-image",
+    "ruleIndex": 80,
+    "syntheticURL": "https://app.cyberimpact.com/footer-image"
+  },
+  {
+    "vendor": "Data Axle",
+    "host": "ympxl.com",
+    "path": "/log.gif",
+    "ruleIndex": 81,
+    "syntheticURL": "https://ympxl.com/log.gif"
+  },
+  {
+    "vendor": "dataX",
+    "host": "openedlog.bdash-cloud.com",
+    "path": "/opened",
+    "ruleIndex": 82,
+    "syntheticURL": "https://openedlog.bdash-cloud.com/opened"
+  },
+  {
+    "vendor": "dataX",
+    "host": "openedlog.smart-bdash.com",
+    "path": "/opened",
+    "ruleIndex": 83,
+    "syntheticURL": "https://openedlog.smart-bdash.com/opened"
+  },
+  {
+    "vendor": "Dating Profits",
+    "host": "click.xnxxinc.com",
+    "path": "/campaign/track-email/",
+    "ruleIndex": 84,
+    "syntheticURL": "https://click.xnxxinc.com/campaign/track-email/synthetic"
+  },
+  {
+    "vendor": "Discord",
+    "host": "discord.com",
+    "path": "/api/science/",
+    "ruleIndex": 85,
+    "syntheticURL": "https://discord.com/api/science/synthetic"
+  },
+  {
+    "vendor": "DocuMatix",
+    "host": "enews.itcu.org",
+    "path": "/op?m=",
+    "ruleIndex": 86,
+    "syntheticURL": "https://enews.itcu.org/op?m=synthetic"
+  },
+  {
+    "vendor": "Driftem",
+    "host": "driftem.com",
+    "path": "/ltrack",
+    "ruleIndex": 87,
+    "syntheticURL": "https://driftem.com/ltrack"
+  },
+  {
+    "vendor": "Drop",
+    "host": "pixel.massdrop.com",
+    "path": "/open/pixel.gif",
+    "ruleIndex": 88,
+    "syntheticURL": "https://pixel.massdrop.com/open/pixel.gif"
+  },
+  {
+    "vendor": "Dropbox",
+    "host": "dropbox.com",
+    "path": "/l/",
+    "ruleIndex": 89,
+    "syntheticURL": "https://dropbox.com/l/synthetic"
+  },
+  {
+    "vendor": "Dyson",
+    "host": "tracking.dyson.com",
+    "path": "/t/",
+    "ruleIndex": 90,
+    "syntheticURL": "https://tracking.dyson.com/t/synthetic"
+  },
+  {
+    "vendor": "eBay",
+    "host": "ebayadservices.com",
+    "path": "/marketingtracking/v1/impression",
+    "ruleIndex": 91,
+    "syntheticURL": "https://ebayadservices.com/marketingtracking/v1/impression"
+  },
+  {
+    "vendor": "Ebsta",
+    "host": "ebsta.com",
+    "path": "/r/",
+    "ruleIndex": 92,
+    "syntheticURL": "https://ebsta.com/r/synthetic"
+  },
+  {
+    "vendor": "eGain",
+    "host": "notify.egain.cloud",
+    "path": "/egain/notify/",
+    "ruleIndex": 93,
+    "syntheticURL": "https://notify.egain.cloud/egain/notify/synthetic"
+  },
+  {
+    "vendor": "Emarsys",
+    "host": "emarsys.com",
+    "path": "/e2t/o/",
+    "ruleIndex": 94,
+    "syntheticURL": "https://emarsys.com/e2t/o/synthetic"
+  },
+  {
+    "vendor": "Envoke",
+    "host": "envoke.com",
+    "path": "/o/",
+    "ruleIndex": 95,
+    "syntheticURL": "https://envoke.com/o/synthetic"
+  },
+  {
+    "vendor": "Epic Games",
+    "host": "accts.epicgames.com",
+    "path": "/O/",
+    "ruleIndex": 96,
+    "syntheticURL": "https://accts.epicgames.com/O/synthetic"
+  },
+  {
+    "vendor": "Epsilon",
+    "host": "login.dotomi.com",
+    "path": "/ucm/UCMController",
+    "ruleIndex": 97,
+    "syntheticURL": "https://login.dotomi.com/ucm/UCMController"
+  },
+  {
+    "vendor": "eSputnik",
+    "host": "esputnik.com",
+    "path": "/repository/applications/commons/hidden.png",
+    "ruleIndex": 98,
+    "syntheticURL": "https://esputnik.com/repository/applications/commons/hidden.png"
+  },
+  {
+    "vendor": "Etransmail",
+    "host": "ftrans03.com",
+    "path": "/linktrack/",
+    "ruleIndex": 99,
+    "syntheticURL": "https://ftrans03.com/linktrack/synthetic"
+  },
+  {
+    "vendor": "EventBrite",
+    "host": "eventbrite.com",
+    "path": "/emails/action",
+    "ruleIndex": 100,
+    "syntheticURL": "https://eventbrite.com/emails/action"
+  },
+  {
+    "vendor": "EventsInYourArea",
+    "host": "eventsinyourarea.com",
+    "path": "/track/",
+    "ruleIndex": 101,
+    "syntheticURL": "https://eventsinyourarea.com/track/synthetic"
+  },
+  {
+    "vendor": "EveryAction",
+    "host": "click.everyaction.com",
+    "path": "/j/",
+    "ruleIndex": 102,
+    "syntheticURL": "https://click.everyaction.com/j/synthetic"
+  },
+  {
+    "vendor": "Evite",
+    "host": "pippio.com",
+    "path": "/api/sync",
+    "ruleIndex": 103,
+    "syntheticURL": "https://pippio.com/api/sync"
+  },
+  {
+    "vendor": "Evite",
+    "host": "nli.evite.com",
+    "path": "/imp",
+    "ruleIndex": 104,
+    "syntheticURL": "https://nli.evite.com/imp"
+  },
+  {
+    "vendor": "ezyVet",
+    "host": "ezyvet.com",
+    "path": "/email_open_log.php",
+    "ruleIndex": 105,
+    "syntheticURL": "https://ezyvet.com/email_open_log.php"
+  },
+  {
+    "vendor": "Flatastic",
+    "host": "api.flatastic-app.com",
+    "path": "/index.php/img",
+    "ruleIndex": 106,
+    "syntheticURL": "https://api.flatastic-app.com/index.php/img"
+  },
+  {
+    "vendor": "Flipkart",
+    "host": "flipkart.com",
+    "path": "/t/open",
+    "ruleIndex": 107,
+    "syntheticURL": "https://flipkart.com/t/open"
+  },
+  {
+    "vendor": "ForMirror",
+    "host": "formirror.com",
+    "path": "/open/",
+    "ruleIndex": 108,
+    "syntheticURL": "https://formirror.com/open/synthetic"
+  },
+  {
+    "vendor": "FreeLancer",
+    "host": "freelancer.com",
+    "path": "/1px.gif",
+    "ruleIndex": 109,
+    "syntheticURL": "https://freelancer.com/1px.gif"
+  },
+  {
+    "vendor": "FrontApp",
+    "host": "web.frontapp.com",
+    "path": "/api",
+    "ruleIndex": 110,
+    "syntheticURL": "https://web.frontapp.com/api"
+  },
+  {
+    "vendor": "GearBest",
+    "host": "appinthestore.com",
+    "path": "/marketing/mail-user-deal/open",
+    "ruleIndex": 111,
+    "syntheticURL": "https://appinthestore.com/marketing/mail-user-deal/open"
+  },
+  {
+    "vendor": "Gem",
+    "host": "zen.sr",
+    "path": "/o",
+    "ruleIndex": 112,
+    "syntheticURL": "https://zen.sr/o"
+  },
+  {
+    "vendor": "GetBase",
+    "host": "getbase.com",
+    "path": "/e1t/o/",
+    "ruleIndex": 113,
+    "syntheticURL": "https://getbase.com/e1t/o/synthetic"
+  },
+  {
+    "vendor": "GetNotify",
+    "host": "email81.com",
+    "path": "/case",
+    "ruleIndex": 114,
+    "syntheticURL": "https://email81.com/case"
+  },
+  {
+    "vendor": "GitHub",
+    "host": "github.com",
+    "path": "/notifications/beacon/",
+    "ruleIndex": 115,
+    "syntheticURL": "https://github.com/notifications/beacon/synthetic"
+  },
+  {
+    "vendor": "GoDaddy",
+    "host": "email.cloud.secureclick.net",
+    "path": "/view?",
+    "ruleIndex": 116,
+    "syntheticURL": "https://email.cloud.secureclick.net/view?synthetic"
+  },
+  {
+    "vendor": "Google",
+    "host": "ad.doubleclick.net",
+    "path": "/ddm/ad",
+    "ruleIndex": 117,
+    "syntheticURL": "https://ad.doubleclick.net/ddm/ad"
+  },
+  {
+    "vendor": "Google",
+    "host": "google-analytics.com",
+    "path": "/collect",
+    "ruleIndex": 118,
+    "syntheticURL": "https://google-analytics.com/collect"
+  },
+  {
+    "vendor": "Google",
+    "host": "google.com",
+    "path": "/appserve/mkt/img/",
+    "ruleIndex": 119,
+    "syntheticURL": "https://google.com/appserve/mkt/img/synthetic"
+  },
+  {
+    "vendor": "Google",
+    "host": "notifications.google.com",
+    "path": "/g/img/",
+    "ruleIndex": 120,
+    "syntheticURL": "https://notifications.google.com/g/img/synthetic"
+  },
+  {
+    "vendor": "Google",
+    "host": "youtube.com",
+    "path": "/gen_204",
+    "ruleIndex": 121,
+    "syntheticURL": "https://youtube.com/gen_204"
+  },
+  {
+    "vendor": "Google",
+    "host": "notifications.googleapis.com",
+    "path": "/email/t",
+    "ruleIndex": 122,
+    "syntheticURL": "https://notifications.googleapis.com/email/t"
+  },
+  {
+    "vendor": "Google",
+    "host": "youtube.com",
+    "path": "/attribution_link",
+    "ruleIndex": 123,
+    "syntheticURL": "https://youtube.com/attribution_link"
+  },
+  {
+    "vendor": "Grammarly",
+    "host": "grammarly.com",
+    "path": "/open",
+    "ruleIndex": 124,
+    "syntheticURL": "https://grammarly.com/open"
+  },
+  {
+    "vendor": "Granicus",
+    "host": "links.ssa.gov",
+    "path": "/track",
+    "ruleIndex": 125,
+    "syntheticURL": "https://links.ssa.gov/track"
+  },
+  {
+    "vendor": "Groupon",
+    "host": "groupon.com",
+    "path": "/analytic/track.gif?",
+    "ruleIndex": 126,
+    "syntheticURL": "https://groupon.com/analytic/track.gif?synthetic"
+  },
+  {
+    "vendor": "GrowthDot",
+    "host": "growthdot.com",
+    "path": "/api/mail-tracking",
+    "ruleIndex": 127,
+    "syntheticURL": "https://growthdot.com/api/mail-tracking"
+  },
+  {
+    "vendor": "Hiretual",
+    "host": "api.hiretual.com",
+    "path": "/webhooks/tracking/open/",
+    "ruleIndex": 128,
+    "syntheticURL": "https://api.hiretual.com/webhooks/tracking/open/synthetic"
+  },
+  {
+    "vendor": "Homeaway",
+    "host": "trk.homeaway.com",
+    "path": "",
+    "ruleIndex": 129,
+    "syntheticURL": "https://trk.homeaway.com/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.hubspotemail",
+    "path": "",
+    "ruleIndex": 130,
+    "syntheticURL": "https://t.hubspotemail/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.hubspotfree",
+    "path": "",
+    "ruleIndex": 131,
+    "syntheticURL": "https://t.hubspotfree/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.signaux",
+    "path": "",
+    "ruleIndex": 132,
+    "syntheticURL": "https://t.signaux/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.senal",
+    "path": "",
+    "ruleIndex": 133,
+    "syntheticURL": "https://t.senal/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.signale",
+    "path": "",
+    "ruleIndex": 134,
+    "syntheticURL": "https://t.signale/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.sidekickopen",
+    "path": "",
+    "ruleIndex": 135,
+    "syntheticURL": "https://t.sidekickopen/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.sigopn",
+    "path": "",
+    "ruleIndex": 136,
+    "syntheticURL": "https://t.sigopn/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.hsmsdd",
+    "path": "",
+    "ruleIndex": 137,
+    "syntheticURL": "https://t.hsmsdd/"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "track.getsidekick.com",
+    "path": "",
+    "ruleIndex": 138,
+    "syntheticURL": "https://track.getsidekick.com/"
+  },
+  {
+    "vendor": "Hunter.io",
+    "host": "mltrk.io",
+    "path": "/pixel",
+    "ruleIndex": 139,
+    "syntheticURL": "https://mltrk.io/pixel"
+  },
+  {
+    "vendor": "Hyper Hyper",
+    "host": "hyperhub.com.au",
+    "path": "/newhub/api/email/track",
+    "ruleIndex": 140,
+    "syntheticURL": "https://hyperhub.com.au/newhub/api/email/track"
+  },
+  {
+    "vendor": "iContact",
+    "host": "click.icptrack.com",
+    "path": "/icp",
+    "ruleIndex": 141,
+    "syntheticURL": "https://click.icptrack.com/icp"
+  },
+  {
+    "vendor": "Indeed",
+    "host": "subscriptions.indeed.com",
+    "path": "/imgping",
+    "ruleIndex": 142,
+    "syntheticURL": "https://subscriptions.indeed.com/imgping"
+  },
+  {
+    "vendor": "Inflection",
+    "host": "tracking.inflection.io",
+    "path": "",
+    "ruleIndex": 143,
+    "syntheticURL": "https://tracking.inflection.io/"
+  },
+  {
+    "vendor": "Infusion Software",
+    "host": "infusionsoft.com",
+    "path": "/app/emailOpened",
+    "ruleIndex": 144,
+    "syntheticURL": "https://infusionsoft.com/app/emailOpened"
+  },
+  {
+    "vendor": "Integral Ad Science",
+    "host": "pixel.adsafeprotected.com",
+    "path": "",
+    "ruleIndex": 145,
+    "syntheticURL": "https://pixel.adsafeprotected.com/"
+  },
+  {
+    "vendor": "Intercom",
+    "host": "via.intercom.io",
+    "path": "/o",
+    "ruleIndex": 146,
+    "syntheticURL": "https://via.intercom.io/o"
+  },
+  {
+    "vendor": "Intuit",
+    "host": "list-manage.com",
+    "path": "/track/open.php",
+    "ruleIndex": 147,
+    "syntheticURL": "https://list-manage.com/track/open.php"
+  },
+  {
+    "vendor": "Japan Railway",
+    "host": "expy.jp",
+    "path": "/c/",
+    "ruleIndex": 148,
+    "syntheticURL": "https://expy.jp/c/synthetic"
+  },
+  {
+    "vendor": "LaunchBit",
+    "host": "launchbit.com",
+    "path": "/taz-pixel",
+    "ruleIndex": 149,
+    "syntheticURL": "https://launchbit.com/taz-pixel"
+  },
+  {
+    "vendor": "Lidl",
+    "host": "servicemails.lidl.de",
+    "path": "/d/d.gif",
+    "ruleIndex": 150,
+    "syntheticURL": "https://servicemails.lidl.de/d/d.gif"
+  },
+  {
+    "vendor": "LinkedIn",
+    "host": "linkedin.com",
+    "path": "/emimp/",
+    "ruleIndex": 151,
+    "syntheticURL": "https://linkedin.com/emimp/synthetic"
+  },
+  {
+    "vendor": "LinkedIn",
+    "host": "help.linkedin.com",
+    "path": "/rd/",
+    "ruleIndex": 152,
+    "syntheticURL": "https://help.linkedin.com/rd/synthetic"
+  },
+  {
+    "vendor": "Liveclicker",
+    "host": "em.realtime.email",
+    "path": "/service/rte?kind=duration",
+    "ruleIndex": 153,
+    "syntheticURL": "https://em.realtime.email/service/rte?kind=durationsynthetic"
+  },
+  {
+    "vendor": "Keychron",
+    "host": "keychron.com",
+    "path": "/_t/open/",
+    "ruleIndex": 154,
+    "syntheticURL": "https://keychron.com/_t/open/synthetic"
+  },
+  {
+    "vendor": "Klaviyo",
+    "host": "trk.klaviyomail.com",
+    "path": "",
+    "ruleIndex": 155,
+    "syntheticURL": "https://trk.klaviyomail.com/"
+  },
+  {
+    "vendor": "Magento",
+    "host": "magento.com",
+    "path": "/trk",
+    "ruleIndex": 156,
+    "syntheticURL": "https://magento.com/trk"
+  },
+  {
+    "vendor": "Mailbird",
+    "host": "tracking.getmailbird.com",
+    "path": "/OpenTrackingPixel/",
+    "ruleIndex": 157,
+    "syntheticURL": "https://tracking.getmailbird.com/OpenTrackingPixel/synthetic"
+  },
+  {
+    "vendor": "Mailbutler",
+    "host": "bowtie.mailbutler.io",
+    "path": "/tracking/hit/",
+    "ruleIndex": 158,
+    "syntheticURL": "https://bowtie.mailbutler.io/tracking/hit/synthetic"
+  },
+  {
+    "vendor": "Mailcastr",
+    "host": "mailcastr.com",
+    "path": "/image/",
+    "ruleIndex": 159,
+    "syntheticURL": "https://mailcastr.com/image/synthetic"
+  },
+  {
+    "vendor": "MailCoral",
+    "host": "mailcoral.com",
+    "path": "/open",
+    "ruleIndex": 160,
+    "syntheticURL": "https://mailcoral.com/open"
+  },
+  {
+    "vendor": "MailInifinity",
+    "host": "mailinifinity.com",
+    "path": "/ptrack",
+    "ruleIndex": 161,
+    "syntheticURL": "https://mailinifinity.com/ptrack"
+  },
+  {
+    "vendor": "Mailshake",
+    "host": "w1.mslai.net",
+    "path": "/prod/open/",
+    "ruleIndex": 162,
+    "syntheticURL": "https://w1.mslai.net/prod/open/synthetic"
+  },
+  {
+    "vendor": "Mailshake",
+    "host": "w1.msstnu.com",
+    "path": "/prod/open/",
+    "ruleIndex": 163,
+    "syntheticURL": "https://w1.msstnu.com/prod/open/synthetic"
+  },
+  {
+    "vendor": "Mailspring",
+    "host": "getmailspring.com",
+    "path": "/open",
+    "ruleIndex": 164,
+    "syntheticURL": "https://getmailspring.com/open"
+  },
+  {
+    "vendor": "Mailspring",
+    "host": "img.secureserver.net",
+    "path": "/bbimage.aspx",
+    "ruleIndex": 165,
+    "syntheticURL": "https://img.secureserver.net/bbimage.aspx"
+  },
+  {
+    "vendor": "MailTag",
+    "host": "mailtag.io",
+    "path": "/email-event",
+    "ruleIndex": 166,
+    "syntheticURL": "https://mailtag.io/email-event"
+  },
+  {
+    "vendor": "MailTrack",
+    "host": "mailtrack.io",
+    "path": "/trace",
+    "ruleIndex": 167,
+    "syntheticURL": "https://mailtrack.io/trace"
+  },
+  {
+    "vendor": "Mailzter",
+    "host": "mailzter.in",
+    "path": "/ltrack",
+    "ruleIndex": 168,
+    "syntheticURL": "https://mailzter.in/ltrack"
+  },
+  {
+    "vendor": "Mapp",
+    "host": "enews.zdnet.com",
+    "path": "/imagelibrary/",
+    "ruleIndex": 169,
+    "syntheticURL": "https://enews.zdnet.com/imagelibrary/synthetic"
+  },
+  {
+    "vendor": "MDirector",
+    "host": "track.mdrctr.com",
+    "path": "/track/open/key/",
+    "ruleIndex": 170,
+    "syntheticURL": "https://track.mdrctr.com/track/open/key/synthetic"
+  },
+  {
+    "vendor": "Meta",
+    "host": "facebook.com",
+    "path": "/aymt/aa/",
+    "ruleIndex": 171,
+    "syntheticURL": "https://facebook.com/aymt/aa/synthetic"
+  },
+  {
+    "vendor": "Meta",
+    "host": "facebook.com",
+    "path": "/r/v/",
+    "ruleIndex": 172,
+    "syntheticURL": "https://facebook.com/r/v/synthetic"
+  },
+  {
+    "vendor": "Meta",
+    "host": "facebook.com",
+    "path": "/email_open_log_pic.php",
+    "ruleIndex": 173,
+    "syntheticURL": "https://facebook.com/email_open_log_pic.php"
+  },
+  {
+    "vendor": "Meta",
+    "host": "facebookdevelopers.com",
+    "path": "/trk",
+    "ruleIndex": 174,
+    "syntheticURL": "https://facebookdevelopers.com/trk"
+  },
+  {
+    "vendor": "Meta",
+    "host": "fb.com",
+    "path": "/trk",
+    "ruleIndex": 175,
+    "syntheticURL": "https://fb.com/trk"
+  },
+  {
+    "vendor": "MetaData",
+    "host": "metadata.io",
+    "path": "/e1t/o/",
+    "ruleIndex": 176,
+    "syntheticURL": "https://metadata.io/e1t/o/synthetic"
+  },
+  {
+    "vendor": "Microsoft",
+    "host": "svc.dynamics.com",
+    "path": "/t/i/",
+    "ruleIndex": 177,
+    "syntheticURL": "https://svc.dynamics.com/t/i/synthetic"
+  },
+  {
+    "vendor": "Microsoft",
+    "host": "dist.nam.formspro.microsoft.com",
+    "path": "/api/invite/outbound/",
+    "ruleIndex": 178,
+    "syntheticURL": "https://dist.nam.formspro.microsoft.com/api/invite/outbound/synthetic"
+  },
+  {
+    "vendor": "MixMax",
+    "host": "track.mixmax.com",
+    "path": "",
+    "ruleIndex": 179,
+    "syntheticURL": "https://track.mixmax.com/"
+  },
+  {
+    "vendor": "MixMax",
+    "host": "mixmax.com",
+    "path": "/api/track/",
+    "ruleIndex": 180,
+    "syntheticURL": "https://mixmax.com/api/track/synthetic"
+  },
+  {
+    "vendor": "Mixpanel",
+    "host": "api.mixpanel.com",
+    "path": "/tr",
+    "ruleIndex": 181,
+    "syntheticURL": "https://api.mixpanel.com/tr"
+  },
+  {
+    "vendor": "Moneyforward",
+    "host": "tm.moneyforward.com",
+    "path": "/I/",
+    "ruleIndex": 182,
+    "syntheticURL": "https://tm.moneyforward.com/I/synthetic"
+  },
+  {
+    "vendor": "MyEmma",
+    "host": "e2ma.net",
+    "path": "/track",
+    "ruleIndex": 183,
+    "syntheticURL": "https://e2ma.net/track"
+  },
+  {
+    "vendor": "MyEmma",
+    "host": "t.e2ma.net",
+    "path": "",
+    "ruleIndex": 184,
+    "syntheticURL": "https://t.e2ma.net/"
+  },
+  {
+    "vendor": "Nation Builder",
+    "host": "nationbuilder.com",
+    "path": "/r/o",
+    "ruleIndex": 185,
+    "syntheticURL": "https://nationbuilder.com/r/o"
+  },
+  {
+    "vendor": "NeteCart",
+    "host": "netecart.com",
+    "path": "/ltrack",
+    "ruleIndex": 186,
+    "syntheticURL": "https://netecart.com/ltrack"
+  },
+  {
+    "vendor": "Netflix",
+    "host": "beaconimages.netflix.net",
+    "path": "/img/",
+    "ruleIndex": 187,
+    "syntheticURL": "https://beaconimages.netflix.net/img/synthetic"
+  },
+  {
+    "vendor": "NetHunt",
+    "host": "nethunt.com",
+    "path": "/api/v1/track/email/",
+    "ruleIndex": 188,
+    "syntheticURL": "https://nethunt.com/api/v1/track/email/synthetic"
+  },
+  {
+    "vendor": "NTT",
+    "host": "club-ntt-west.com",
+    "path": "/cn-w/cmn/img/1.png",
+    "ruleIndex": 189,
+    "syntheticURL": "https://club-ntt-west.com/cn-w/cmn/img/1.png"
+  },
+  {
+    "vendor": "OpenBracket",
+    "host": "openbracket.co",
+    "path": "/track",
+    "ruleIndex": 190,
+    "syntheticURL": "https://openbracket.co/track"
+  },
+  {
+    "vendor": "OpenWork",
+    "host": "openwork.jp",
+    "path": "/log_mail_open_com",
+    "ruleIndex": 191,
+    "syntheticURL": "https://openwork.jp/log_mail_open_com"
+  },
+  {
+    "vendor": "Opicle",
+    "host": "track.opicle.com",
+    "path": "",
+    "ruleIndex": 192,
+    "syntheticURL": "https://track.opicle.com/"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "tags.bluekai.com",
+    "path": "/site",
+    "ruleIndex": 193,
+    "syntheticURL": "https://tags.bluekai.com/site"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "en25.com",
+    "path": "/e/",
+    "ruleIndex": 194,
+    "syntheticURL": "https://en25.com/e/synthetic"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "dynect.net",
+    "path": "/trk.php",
+    "ruleIndex": 195,
+    "syntheticURL": "https://dynect.net/trk.php"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "lifelock.custhelp.com",
+    "path": "/rd/",
+    "ruleIndex": 196,
+    "syntheticURL": "https://lifelock.custhelp.com/rd/synthetic"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "bm5150.com",
+    "path": "/t/",
+    "ruleIndex": 197,
+    "syntheticURL": "https://bm5150.com/t/synthetic"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "bm23.com",
+    "path": "/t/",
+    "ruleIndex": 198,
+    "syntheticURL": "https://bm23.com/t/synthetic"
+  },
+  {
+    "vendor": "OutMaster",
+    "host": "outmaster.co",
+    "path": "/mailer/index.php/campaigns/",
+    "ruleIndex": 199,
+    "syntheticURL": "https://outmaster.co/mailer/index.php/campaigns/synthetic"
+  },
+  {
+    "vendor": "Outreach",
+    "host": "outrch.com",
+    "path": "/api/mailings/opened",
+    "ruleIndex": 200,
+    "syntheticURL": "https://outrch.com/api/mailings/opened"
+  },
+  {
+    "vendor": "Outreach",
+    "host": "getoutreach.com",
+    "path": "/api/mailings/opened",
+    "ruleIndex": 201,
+    "syntheticURL": "https://getoutreach.com/api/mailings/opened"
+  },
+  {
+    "vendor": "Outreach",
+    "host": "a.science-recruiting.com",
+    "path": "/api/mailings/opened",
+    "ruleIndex": 202,
+    "syntheticURL": "https://a.science-recruiting.com/api/mailings/opened"
+  },
+  {
+    "vendor": "pafin",
+    "host": "mail.cryptact.com",
+    "path": "/ty/v/",
+    "ruleIndex": 203,
+    "syntheticURL": "https://mail.cryptact.com/ty/v/synthetic"
+  },
+  {
+    "vendor": "PayBack",
+    "host": "email.payback.in",
+    "path": "/a/",
+    "ruleIndex": 204,
+    "syntheticURL": "https://email.payback.in/a/synthetic"
+  },
+  {
+    "vendor": "PayBack",
+    "host": "mail.payback.in",
+    "path": "/tr/",
+    "ruleIndex": 205,
+    "syntheticURL": "https://mail.payback.in/tr/synthetic"
+  },
+  {
+    "vendor": "PayPal",
+    "host": "paypal-communication.com",
+    "path": "/O/",
+    "ruleIndex": 206,
+    "syntheticURL": "https://paypal-communication.com/O/synthetic"
+  },
+  {
+    "vendor": "PayPal",
+    "host": "t.paypal.com",
+    "path": "/ts?",
+    "ruleIndex": 207,
+    "syntheticURL": "https://t.paypal.com/ts?synthetic"
+  },
+  {
+    "vendor": "Paystone",
+    "host": "link.datacandy.com",
+    "path": "/i/",
+    "ruleIndex": 208,
+    "syntheticURL": "https://link.datacandy.com/i/synthetic"
+  },
+  {
+    "vendor": "Paytm",
+    "host": "trk.paytmemail.com",
+    "path": "",
+    "ruleIndex": 209,
+    "syntheticURL": "https://trk.paytmemail.com/"
+  },
+  {
+    "vendor": "Peach Aviation",
+    "host": "mlapp.flypeach.com",
+    "path": "/mail/prod/receipt/read.php?id=",
+    "ruleIndex": 210,
+    "syntheticURL": "https://mlapp.flypeach.com/mail/prod/receipt/read.php?id=synthetic"
+  },
+  {
+    "vendor": "Peach Aviation",
+    "host": "mag.flypeach.com",
+    "path": "/c/",
+    "ruleIndex": 211,
+    "syntheticURL": "https://mag.flypeach.com/c/synthetic"
+  },
+  {
+    "vendor": "PersistIQ",
+    "host": "infinite-stream-5194.herokuapp.com",
+    "path": "/pixel",
+    "ruleIndex": 212,
+    "syntheticURL": "https://infinite-stream-5194.herokuapp.com/pixel"
+  },
+  {
+    "vendor": "PipeDrive",
+    "host": "api.nylas.com",
+    "path": "/open",
+    "ruleIndex": 213,
+    "syntheticURL": "https://api.nylas.com/open"
+  },
+  {
+    "vendor": "Playdom",
+    "host": "playdom.com",
+    "path": "/g",
+    "ruleIndex": 214,
+    "syntheticURL": "https://playdom.com/g"
+  },
+  {
+    "vendor": "Plusgrade",
+    "host": "upgrade.plusgrade.com",
+    "path": "/offer/",
+    "ruleIndex": 215,
+    "syntheticURL": "https://upgrade.plusgrade.com/offer/synthetic"
+  },
+  {
+    "vendor": "Polymail",
+    "host": "polymail.io",
+    "path": "/v2/z/",
+    "ruleIndex": 216,
+    "syntheticURL": "https://polymail.io/v2/z/synthetic"
+  },
+  {
+    "vendor": "ProlificMail",
+    "host": "prolificmail.com",
+    "path": "/ltrack",
+    "ruleIndex": 217,
+    "syntheticURL": "https://prolificmail.com/ltrack"
+  },
+  {
+    "vendor": "Qualtrics",
+    "host": "survey.satrixresearch.com",
+    "path": "/subscription/watermark.gif",
+    "ruleIndex": 218,
+    "syntheticURL": "https://survey.satrixresearch.com/subscription/watermark.gif"
+  },
+  {
+    "vendor": "Quora",
+    "host": "quora.com",
+    "path": "/qemail/mark_read",
+    "ruleIndex": 219,
+    "syntheticURL": "https://quora.com/qemail/mark_read"
+  },
+  {
+    "vendor": "Rabobank",
+    "host": "mail.rabobank.nl",
+    "path": "/public/o/",
+    "ruleIndex": 220,
+    "syntheticURL": "https://mail.rabobank.nl/public/o/synthetic"
+  },
+  {
+    "vendor": "Rakuten",
+    "host": "img.travel.rakuten.co.jp",
+    "path": "/share/mail/img/open/",
+    "ruleIndex": 221,
+    "syntheticURL": "https://img.travel.rakuten.co.jp/share/mail/img/open/synthetic"
+  },
+  {
+    "vendor": "Rakuten",
+    "host": "cl.rakuten-bank.co.jp",
+    "path": "/rw/beacon_",
+    "ruleIndex": 222,
+    "syntheticURL": "https://cl.rakuten-bank.co.jp/rw/beacon_"
+  },
+  {
+    "vendor": "Rakuten",
+    "host": "cmb.rakuten-sec.co.jp",
+    "path": "/bin/checker",
+    "ruleIndex": 223,
+    "syntheticURL": "https://cmb.rakuten-sec.co.jp/bin/checker"
+  },
+  {
+    "vendor": "ReplyCal",
+    "host": "replycal.com",
+    "path": "/home/index/?token",
+    "ruleIndex": 224,
+    "syntheticURL": "https://replycal.com/home/index/?tokensynthetic"
+  },
+  {
+    "vendor": "Responder.co.il",
+    "host": "opens.responder.co.il",
+    "path": "",
+    "ruleIndex": 225,
+    "syntheticURL": "https://opens.responder.co.il/"
+  },
+  {
+    "vendor": "Rewe",
+    "host": "epost.rewe.de",
+    "path": "/action/view/",
+    "ruleIndex": 226,
+    "syntheticURL": "https://epost.rewe.de/action/view/synthetic"
+  },
+  {
+    "vendor": "Rocketbolt",
+    "host": "email.rocketbolt.com",
+    "path": "/o/",
+    "ruleIndex": 227,
+    "syntheticURL": "https://email.rocketbolt.com/o/synthetic"
+  },
+  {
+    "vendor": "Rule",
+    "host": "app.rule.io",
+    "path": "/track/image",
+    "ruleIndex": 228,
+    "syntheticURL": "https://app.rule.io/track/image"
+  },
+  {
+    "vendor": "Sailthru",
+    "host": "sailthru.com",
+    "path": "/trk",
+    "ruleIndex": 229,
+    "syntheticURL": "https://sailthru.com/trk"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "salesforceiq.com",
+    "path": "/t.png",
+    "ruleIndex": 230,
+    "syntheticURL": "https://salesforceiq.com/t.png"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "beacon.krxd.net",
+    "path": "",
+    "ruleIndex": 231,
+    "syntheticURL": "https://beacon.krxd.net/"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "app.relateiq.com",
+    "path": "/t.png",
+    "ruleIndex": 232,
+    "syntheticURL": "https://app.relateiq.com/t.png"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "pixel.inbox.exacttarget.com",
+    "path": "/pixel.gif",
+    "ruleIndex": 233,
+    "syntheticURL": "https://pixel.inbox.exacttarget.com/pixel.gif"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "pardot.com",
+    "path": "/r/",
+    "ruleIndex": 234,
+    "syntheticURL": "https://pardot.com/r/synthetic"
+  },
+  {
+    "vendor": "SalesHandy",
+    "host": "saleshandy.com",
+    "path": "/web/email/countopened",
+    "ruleIndex": 235,
+    "syntheticURL": "https://saleshandy.com/web/email/countopened"
+  },
+  {
+    "vendor": "SalesLoft",
+    "host": "salesloft.com",
+    "path": "/email_trackers",
+    "ruleIndex": 236,
+    "syntheticURL": "https://salesloft.com/email_trackers"
+  },
+  {
+    "vendor": "Selligent",
+    "host": "strongview.com",
+    "path": "/t",
+    "ruleIndex": 237,
+    "syntheticURL": "https://strongview.com/t"
+  },
+  {
+    "vendor": "Sendinblue",
+    "host": "sendibw.com",
+    "path": "/track/",
+    "ruleIndex": 238,
+    "syntheticURL": "https://sendibw.com/track/synthetic"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.net",
+    "path": "/trk",
+    "ruleIndex": 239,
+    "syntheticURL": "https://sendgrid.net/trk"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.net",
+    "path": "/mpss/o",
+    "ruleIndex": 240,
+    "syntheticURL": "https://sendgrid.net/mpss/o"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.net",
+    "path": "/ss/o",
+    "ruleIndex": 241,
+    "syntheticURL": "https://sendgrid.net/ss/o"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.com",
+    "path": "/wf/open",
+    "ruleIndex": 242,
+    "syntheticURL": "https://sendgrid.com/wf/open"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.com",
+    "path": "/trk",
+    "ruleIndex": 243,
+    "syntheticURL": "https://sendgrid.com/trk"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.com",
+    "path": "/mpss/o",
+    "ruleIndex": 244,
+    "syntheticURL": "https://sendgrid.com/mpss/o"
+  },
+  {
+    "vendor": "SendGrid",
+    "host": "sendgrid.com",
+    "path": "/ss/o",
+    "ruleIndex": 245,
+    "syntheticURL": "https://sendgrid.com/ss/o"
+  },
+  {
+    "vendor": "Signal",
+    "host": "signl.live",
+    "path": "/tracker",
+    "ruleIndex": 246,
+    "syntheticURL": "https://signl.live/tracker"
+  },
+  {
+    "vendor": "Smore",
+    "host": "smore.com",
+    "path": "/app/reporting/pixel/",
+    "ruleIndex": 247,
+    "syntheticURL": "https://smore.com/app/reporting/pixel/synthetic"
+  },
+  {
+    "vendor": "Splio",
+    "host": "trk-2.net",
+    "path": "/ouv",
+    "ruleIndex": 248,
+    "syntheticURL": "https://trk-2.net/ouv"
+  },
+  {
+    "vendor": "Steam",
+    "host": "store.steampowered.com",
+    "path": "/emi/",
+    "ruleIndex": 249,
+    "syntheticURL": "https://store.steampowered.com/emi/synthetic"
+  },
+  {
+    "vendor": "Step Coupon",
+    "host": "step-coupon.com",
+    "path": "/review_mail_read_status.html",
+    "ruleIndex": 250,
+    "syntheticURL": "https://step-coupon.com/review_mail_read_status.html"
+  },
+  {
+    "vendor": "Squarespace",
+    "host": "engage.squarespace-mail.com",
+    "path": "/v2/a.gif",
+    "ruleIndex": 251,
+    "syntheticURL": "https://engage.squarespace-mail.com/v2/a.gif"
+  },
+  {
+    "vendor": "Substack",
+    "host": "substack.com",
+    "path": "/o/",
+    "ruleIndex": 252,
+    "syntheticURL": "https://substack.com/o/synthetic"
+  },
+  {
+    "vendor": "Taguchi",
+    "host": "taguchimail.com",
+    "path": "/i/app",
+    "ruleIndex": 253,
+    "syntheticURL": "https://taguchimail.com/i/app"
+  },
+  {
+    "vendor": "TataDocomoBusiness",
+    "host": "tatadocomobusiness.com",
+    "path": "/rts/",
+    "ruleIndex": 254,
+    "syntheticURL": "https://tatadocomobusiness.com/rts/synthetic"
+  },
+  {
+    "vendor": "Telstra",
+    "host": "tapi.telstra.com",
+    "path": "/presentation/v1/notification-mngmt/delivery-status-tracker",
+    "ruleIndex": 255,
+    "syntheticURL": "https://tapi.telstra.com/presentation/v1/notification-mngmt/delivery-status-tracker"
+  },
+  {
+    "vendor": "The Atlantic",
+    "host": "data-cdn.theatlantic.com",
+    "path": "/email.gif",
+    "ruleIndex": 256,
+    "syntheticURL": "https://data-cdn.theatlantic.com/email.gif"
+  },
+  {
+    "vendor": "The Chronicle of Higher Education",
+    "host": "d2uowlhdj52lqx.cloudfront.net",
+    "path": "/emailbeacon.png",
+    "ruleIndex": 257,
+    "syntheticURL": "https://d2uowlhdj52lqx.cloudfront.net/emailbeacon.png"
+  },
+  {
+    "vendor": "TheTopInbox",
+    "host": "thetopinbox.com",
+    "path": "/track/",
+    "ruleIndex": 258,
+    "syntheticURL": "https://thetopinbox.com/track/synthetic"
+  },
+  {
+    "vendor": "The Washington Post",
+    "host": "s2.washingtonpost.com",
+    "path": "/beacon/",
+    "ruleIndex": 259,
+    "syntheticURL": "https://s2.washingtonpost.com/beacon/synthetic"
+  },
+  {
+    "vendor": "Track",
+    "host": "trackapp.io",
+    "path": "/static/img/track.gif",
+    "ruleIndex": 260,
+    "syntheticURL": "https://trackapp.io/static/img/track.gif"
+  },
+  {
+    "vendor": "Trustyou",
+    "host": "analytics.trustyou.com",
+    "path": "/surveys/api/mailing/events/invitation/opened",
+    "ruleIndex": 261,
+    "syntheticURL": "https://analytics.trustyou.com/surveys/api/mailing/events/invitation/opened"
+  },
+  {
+    "vendor": "Twilio",
+    "host": "api.segment.io",
+    "path": "/v1/pixel/track",
+    "ruleIndex": 262,
+    "syntheticURL": "https://api.segment.io/v1/pixel/track"
+  },
+  {
+    "vendor": "Twitch",
+    "host": "spade.twitch.tv",
+    "path": "/track",
+    "ruleIndex": 263,
+    "syntheticURL": "https://spade.twitch.tv/track"
+  },
+  {
+    "vendor": "Twitter",
+    "host": "twitter.com",
+    "path": "/scribe/ibis",
+    "ruleIndex": 264,
+    "syntheticURL": "https://twitter.com/scribe/ibis"
+  },
+  {
+    "vendor": "Unsplash",
+    "host": "email.unsplash.com",
+    "path": "/o/",
+    "ruleIndex": 265,
+    "syntheticURL": "https://email.unsplash.com/o/synthetic"
+  },
+  {
+    "vendor": "US Bancorp",
+    "host": "post-images.com",
+    "path": "/amy/open.action",
+    "ruleIndex": 266,
+    "syntheticURL": "https://post-images.com/amy/open.action"
+  },
+  {
+    "vendor": "User.com",
+    "host": "user.com",
+    "path": "/emails/open/",
+    "ruleIndex": 267,
+    "syntheticURL": "https://user.com/emails/open/synthetic"
+  },
+  {
+    "vendor": "Validity",
+    "host": "returnpath.net",
+    "path": "/pixel.gif",
+    "ruleIndex": 268,
+    "syntheticURL": "https://returnpath.net/pixel.gif"
+  },
+  {
+    "vendor": "Varibase",
+    "host": "e.varibase.com",
+    "path": "/mail/MOS",
+    "ruleIndex": 269,
+    "syntheticURL": "https://e.varibase.com/mail/MOS"
+  },
+  {
+    "vendor": "Vcommission",
+    "host": "tracking.vcommission.com",
+    "path": "",
+    "ruleIndex": 270,
+    "syntheticURL": "https://tracking.vcommission.com/"
+  },
+  {
+    "vendor": "Verizon",
+    "host": "verizon.com",
+    "path": "/econtact/ecrm/EmailTracking.serv",
+    "ruleIndex": 271,
+    "syntheticURL": "https://verizon.com/econtact/ecrm/EmailTracking.serv"
+  },
+  {
+    "vendor": "VinSolutions",
+    "host": "vinlens.com",
+    "path": "/email.ashx?c=",
+    "ruleIndex": 272,
+    "syntheticURL": "https://vinlens.com/email.ashx?c=synthetic"
+  },
+  {
+    "vendor": "VoIP.ms",
+    "host": "voip.ms",
+    "path": "/email.php?id=",
+    "ruleIndex": 273,
+    "syntheticURL": "https://voip.ms/email.php?id=synthetic"
+  },
+  {
+    "vendor": "Vtiger",
+    "host": "od2.vtiger.com",
+    "path": "/shorturl.php",
+    "ruleIndex": 274,
+    "syntheticURL": "https://od2.vtiger.com/shorturl.php"
+  },
+  {
+    "vendor": "Walmart",
+    "host": "w-mt.co",
+    "path": "/g/rptrcks/comm-smart-app/services/tracking/openTracker",
+    "ruleIndex": 275,
+    "syntheticURL": "https://w-mt.co/g/rptrcks/comm-smart-app/services/tracking/openTracker"
+  },
+  {
+    "vendor": "We Are Web",
+    "host": "tracking.weareweb.in",
+    "path": "/index.php/campaigns/",
+    "ruleIndex": 276,
+    "syntheticURL": "https://tracking.weareweb.in/index.php/campaigns/synthetic"
+  },
+  {
+    "vendor": "Windscribe",
+    "host": "windscribe.com",
+    "path": "/pixel",
+    "ruleIndex": 277,
+    "syntheticURL": "https://windscribe.com/pixel"
+  },
+  {
+    "vendor": "WildApricot",
+    "host": "wildapricot.com",
+    "path": "/o/",
+    "ruleIndex": 278,
+    "syntheticURL": "https://wildapricot.com/o/synthetic"
+  },
+  {
+    "vendor": "WildApricot",
+    "host": "wildapricot.org",
+    "path": "/emailtracker",
+    "ruleIndex": 279,
+    "syntheticURL": "https://wildapricot.org/emailtracker"
+  },
+  {
+    "vendor": "Wise",
+    "host": "links.transferwise.com",
+    "path": "/track/",
+    "ruleIndex": 280,
+    "syntheticURL": "https://links.transferwise.com/track/synthetic"
+  },
+  {
+    "vendor": "Wish",
+    "host": "wish.com",
+    "path": "/email-beacon.png",
+    "ruleIndex": 281,
+    "syntheticURL": "https://wish.com/email-beacon.png"
+  },
+  {
+    "vendor": "WordPress",
+    "host": "pixel.wp.com",
+    "path": "/t.gif",
+    "ruleIndex": 282,
+    "syntheticURL": "https://pixel.wp.com/t.gif"
+  },
+  {
+    "vendor": "Yahoo!",
+    "host": "a.analytics.yahoo.com",
+    "path": "/p.pl",
+    "ruleIndex": 283,
+    "syntheticURL": "https://a.analytics.yahoo.com/p.pl"
+  },
+  {
+    "vendor": "Yahoo! Japan",
+    "host": "dsb.yahoo.co.jp",
+    "path": "/api/v1/clear.gif",
+    "ruleIndex": 284,
+    "syntheticURL": "https://dsb.yahoo.co.jp/api/v1/clear.gif"
+  },
+  {
+    "vendor": "Yesware",
+    "host": "yesware.com",
+    "path": "/trk",
+    "ruleIndex": 285,
+    "syntheticURL": "https://yesware.com/trk"
+  },
+  {
+    "vendor": "Yesware",
+    "host": "yesware.com",
+    "path": "/t/",
+    "ruleIndex": 286,
+    "syntheticURL": "https://yesware.com/t/synthetic"
+  },
+  {
+    "vendor": "Yesware",
+    "host": "t.yesware.com",
+    "path": "",
+    "ruleIndex": 287,
+    "syntheticURL": "https://t.yesware.com/"
+  },
+  {
+    "vendor": "Zendesk",
+    "host": "futuresimple.com",
+    "path": "/api/v1/sprite.png",
+    "ruleIndex": 288,
+    "syntheticURL": "https://futuresimple.com/api/v1/sprite.png"
+  },
+  {
+    "vendor": "Zeta Global",
+    "host": "e.newsletters.cnn.com",
+    "path": "/open/",
+    "ruleIndex": 289,
+    "syntheticURL": "https://e.newsletters.cnn.com/open/synthetic"
+  },
+  {
+    "vendor": "Zeta Global",
+    "host": "e.email.consumerreports.org",
+    "path": "/open/",
+    "ruleIndex": 290,
+    "syntheticURL": "https://e.email.consumerreports.org/open/synthetic"
+  },
+  {
+    "vendor": "Zoho",
+    "host": "maillist-manage.com",
+    "path": "/clicks/",
+    "ruleIndex": 291,
+    "syntheticURL": "https://maillist-manage.com/clicks/synthetic"
+  }
+]
