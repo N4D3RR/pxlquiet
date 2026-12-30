@@ -20,19 +20,32 @@ struct PxlQuietHost {
             let r=inspector.inspect(data)
             guard r.status == .analyzed,r.report?.known == 1,r.report?.suspected == 1,
                   r.report?.vendors["GitHub"] == 1 else {print("FAIL: demo result");exit(1)}
-            print("PASS: packaged app demo, one catalog match and one suspected pixel")
+            let temp=FileManager.default.temporaryDirectory.appendingPathComponent("pxlquiet-packaged-report-"+UUID().uuidString,isDirectory:true)
+            defer {try? FileManager.default.removeItem(at:temp)}
+            let testStore=LocalReportStore(fileURL:temp.appendingPathComponent("stats.json"))
+            do {
+                guard let report=r.report,try testStore.record(data:data,report:report) == .recorded,
+                      try testStore.record(data:data,report:report) == .duplicate,
+                      try testStore.summary().inspected==1 else {print("FAIL: packaged report");exit(1)}
+                try testStore.clear()
+                guard try testStore.summary().inspected==0 else {print("FAIL: packaged erase");exit(1)}
+            } catch {print("FAIL: packaged report storage");exit(1)}
+            print("PASS: packaged app demo and opt-in report dedup/erase")
             return
         }
+        let store=LocalReportStore.standard()
+        _ = try? store?.summary() // Prune expired records when the app is opened.
         let app=NSApplication.shared
         app.setActivationPolicy(.regular)
         app.activate(ignoringOtherApps:true)
         while true {
             let alert=NSAlert()
-            alert.messageText="PxlQuiet 0.3"
-            alert.informativeText="Protezione automatica: 293 regole locali in Apple Mail.\n\nIspettore facoltativo: analizza un file .eml o .html che scegli tu, senza connessione, archiviazione o modifica del messaggio. Rilevamenti stimati, non eventi di blocco. I messaggi firmati o cifrati riconosciuti non vengono analizzati."
+            alert.messageText="PxlQuiet 0.4"
+            alert.informativeText="Protezione automatica: 293 regole locali in Apple Mail.\n\nIspettore facoltativo: analizza un file .eml o .html che scegli tu, senza connessioni o modifica del messaggio. Solo se scegli Registra viene salvato un conteggio locale per il report di 30 giorni. Rilevamenti stimati, non eventi di blocco. I messaggi firmati o cifrati riconosciuti non vengono analizzati."
             alert.addButton(withTitle:"Analizza file…")
-            alert.addButton(withTitle:"Chiudi")
+            alert.addButton(withTitle:"Report 30 giorni")
             alert.addButton(withTitle:"Prova la demo")
+            alert.addButton(withTitle:"Chiudi")
             switch alert.runModal() {
             case .alertFirstButtonReturn:
                 let panel=NSOpenPanel()
@@ -50,10 +63,12 @@ struct PxlQuietHost {
                     let handle=try FileHandle(forReadingFrom:url)
                     defer {try? handle.close()}
                     let bytes=try handle.read(upToCount:MessageInspector.maxBytes+1) ?? Data()
-                    if ext=="eml" {display(inspector.inspect(bytes))}
-                    else if bytes.count<=2_000_000,let html=String(data:bytes,encoding:.utf8) {display(.init(status:.analyzed,report:inspector.detector.analyze(html)))}
+                    if ext=="eml" {display(inspector.inspect(bytes),recordData:bytes,store:store)}
+                    else if bytes.count<=2_000_000,let html=String(data:bytes,encoding:.utf8) {display(.init(status:.analyzed,report:inspector.detector.analyze(html)),recordData:bytes,store:store)}
                     else {show("File non supportato","Serve HTML UTF-8 fino a 2 MB.")}
                 } catch {show("Impossibile leggere il file","Il file non è stato modificato.")}
+            case .alertSecondButtonReturn:
+                dashboard(store)
             case .alertThirdButtonReturn:
                 if let demoURL,let bytes=try? Data(contentsOf:demoURL) {display(inspector.inspect(bytes))}
                 else {show("Demo non disponibile","Il file dimostrativo non è disponibile.")}
@@ -65,7 +80,7 @@ struct PxlQuietHost {
     @MainActor static func show(_ title:String,_ detail:String){
         let result=NSAlert();result.messageText=title;result.informativeText=detail;result.addButton(withTitle:"OK");result.runModal()
     }
-    @MainActor static func display(_ inspection:MessageInspection) {
+    @MainActor static func display(_ inspection:MessageInspection,recordData:Data?=nil,store:LocalReportStore?=nil) {
         switch inspection.status {
         case .protected:show("Messaggio protetto","Messaggio firmato o cifrato: escluso dall'analisi.");return
         case .noHTML:show("Nessuna parte HTML","Non è presente un corpo HTML analizzabile.");return
@@ -76,6 +91,40 @@ struct PxlQuietHost {
         guard let r=inspection.report else {return}
         let labels=r.vendors.sorted{$0.value==$1.value ? $0.key<$1.key : $0.value>$1.value}.prefix(15).map{"\($0.key): \($0.value)"}.joined(separator:"\n")
         let detail="Corrispondenze con il catalogo: \(r.known)\nPixel sospetti: \(r.suspected)\n\(labels.isEmpty ? "" : "\nServizi associati alle regole:\n"+labels+"\n")\n"+(r.truncated ? "Analisi incompleta: raggiunto il limite. " : "")+"I risultati indicano corrispondenze e ipotesi; non garantiscono l'assenza di altri tracker e non rappresentano richieste bloccate. Nessun contenuto è stato salvato."
-        show("Risultato dell'analisi locale",detail)
+        let result=NSAlert()
+        result.messageText="Risultato dell'analisi locale"
+        result.informativeText=detail
+        result.addButton(withTitle:"Chiudi")
+        let canRecord = !r.truncated && recordData != nil && store != nil
+        if canRecord {result.addButton(withTitle:"Registra nel report")}
+        if result.runModal() == .alertSecondButtonReturn,canRecord,let recordData,let store {
+            do {
+                switch try store.record(data:recordData,report:r) {
+                case .recorded:show("Registrato","Salvati soltanto i conteggi e un'impronta locale HMAC per evitare duplicati; nessun contenuto o URL.")
+                case .duplicate:show("Già registrato","Questo stesso file è già presente nel periodo di 30 giorni.")
+                case .incomplete:show("Non registrato","L'analisi incompleta non viene inclusa nel report.")
+                }
+            } catch {show("Report non disponibile","Non è stato possibile aggiornare l'archivio locale. Il messaggio non è stato modificato.")}
+        }
+    }
+    @MainActor static func dashboard(_ store:LocalReportStore?) {
+        guard let store else {show("Report non disponibile","Cartella locale non disponibile.");return}
+        let result=NSAlert();result.messageText="Report locale - 30 giorni"
+        do {
+            let r=try store.summary()
+            let labels=r.vendorLabels.sorted{$0.value==$1.value ? $0.key<$1.key : $0.value>$1.value}.prefix(15).map{"\($0.key): \($0.value)"}.joined(separator:"\n")
+            result.informativeText="File registrati: \(r.inspected)\nCorrispondenze con il catalogo: \(r.catalogMatches)\nPixel sospetti: \(r.suspectedPixels)\n"+(labels.isEmpty ? "" : "\nServizi associati alle regole:\n"+labels+"\n")+"\nSolo file registrati manualmente. Duplicati per contenuto identico, periodo di 30 giorni UTC; scadenza applicata all'apertura. Non sono eventi di blocco."
+        } catch {result.informativeText="Report non leggibile. I dati non saranno sovrascritti automaticamente; puoi cancellarli se desideri ripartire."}
+        result.addButton(withTitle:"Chiudi")
+        result.addButton(withTitle:"Cancella report…")
+        if result.runModal() == .alertSecondButtonReturn {
+            let confirm=NSAlert();confirm.messageText="Cancellare il report locale?"
+            confirm.informativeText="Elimina statistiche e chiave di deduplicazione. I tuoi messaggi e il blocco antitracking non verranno modificati."
+            confirm.addButton(withTitle:"Annulla");confirm.addButton(withTitle:"Cancella")
+            if confirm.runModal() == .alertSecondButtonReturn {
+                do {try store.clear();show("Report cancellato","L'archivio delle statistiche locali è stato eliminato.")}
+                catch {show("Impossibile cancellare","Non è stato possibile rimuovere l'archivio locale.")}
+            }
+        }
     }
 }

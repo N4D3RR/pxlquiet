@@ -37,3 +37,7 @@
 ## Phase 3 implementation outcome
 
 The optional path is a user-selected read-only .eml/.html file inspector. It analyzes supported decoded HTML from a bounded MIME message without returning or storing body, sender, subject or URLs. The parser refuses recognized signed/encrypted MIME, ambiguous multiple HTML bodies, attachments, unsupported transfer encodings/charsets, malformed input and size/depth limits. It does not claim complete MIME coverage. The host app alone obtains read-only access to explicitly selected files; the content-blocker extension remains unchanged. This provides a useful detection report without enabling a Message Security handler. Future automatic integration remains a separate go/no-go decision.
+
+## Phase 4 outcome: opt-in manual report
+
+The report is intentionally not an automatic inbox-wide log. It stores only aggregate UTC day counters and vendor labels, plus a local keyed HMAC of raw selected file bytes for 30-day deduplication. The HMAC is pseudonymous; exports that change bytes can count separately. No raw email or identifier metadata is stored. Expiration occurs on app open/use; no background process, network permission, App Group, or message security handler is added. A corrupted report is not silently reset, and a visible erase action removes the report and key. The sandboxed host's additional file permission remains user-selected read-only. Report tests use synthetic data and temporary files, never the active user report.
