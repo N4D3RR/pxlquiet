@@ -111,7 +111,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*constantcontact\\.com/email/track",
+      "url-filter": "^https?://([a-z0-9-]+\\.)*constantcontact\\.com/email/track([/?].*)?$",
       "resource-type": [
         "image"
       ]
@@ -155,17 +155,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*trk\\.365offers\\.trade/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*h-cast\\.jp/mail_open([/?].*)?$",
       "resource-type": [
         "image"
@@ -178,17 +167,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*mailing\\.adac\\.de/tr/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.info\\.adobesystems\\.com/",
       "resource-type": [
         "image"
       ]
@@ -265,28 +243,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*sjv\\.io/i/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*gqco\\.net/i/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*ae\\.mmstat\\.com/ae\\.edm\\.edm_open([/?].*)?$",
       "resource-type": [
         "image"
@@ -331,29 +287,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*amazonappservices\\.com/r/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*awscloud\\.com/trk([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*d\\.turn\\.com/r/",
       "resource-type": [
         "image"
       ]
@@ -464,17 +398,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*fzlnk\\.com/AutoAlertEmailHandler\\.ashx([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*openrate\\.aweber\\.com/",
       "resource-type": [
         "image"
       ]
@@ -639,29 +562,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*tracking\\.cirrusinsight\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*inthemoon\\.com/r2\\.php([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*pixel\\.watch/",
       "resource-type": [
         "image"
       ]
@@ -706,17 +607,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*cloudhq\\.io/mail_track([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*coda\\.io/logging/ping([/?].*)?$",
       "resource-type": [
         "image"
       ]
@@ -793,17 +683,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*open\\.convertkit-mail2\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*prosperworks\\.com/tp/t([/?].*)?$",
       "resource-type": [
         "image"
@@ -837,17 +716,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*cuenote\\.jp/c/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*customeriomail\\.com/e/o([/?].*)?$",
       "resource-type": [
         "image"
@@ -871,17 +739,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*c-rings\\.net/Mail/Gif/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*app\\.cyberimpact\\.com/footer-image([/?].*)?$",
       "resource-type": [
         "image"
       ]
@@ -936,17 +793,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*discord\\.com/api/science/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*enews\\.itcu\\.org/op\\?m=",
       "resource-type": [
         "image"
@@ -980,17 +826,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*dropbox\\.com/l/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*tracking\\.dyson\\.com/t/",
       "resource-type": [
         "image"
@@ -1003,17 +838,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*ebayadservices\\.com/marketingtracking/v1/impression([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*ebsta\\.com/r/",
       "resource-type": [
         "image"
       ]
@@ -1123,29 +947,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*click\\.everyaction\\.com/j/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*pippio\\.com/api/sync([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*nli\\.evite\\.com/imp([/?].*)?$",
       "resource-type": [
         "image"
       ]
@@ -1211,17 +1013,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*web\\.frontapp\\.com/api([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*appinthestore\\.com/marketing/mail-user-deal/open([/?].*)?$",
       "resource-type": [
         "image"
@@ -1245,17 +1036,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*getbase\\.com/e1t/o/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*email81\\.com/case([/?].*)?$",
       "resource-type": [
         "image"
       ]
@@ -1420,116 +1200,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*trk\\.homeaway\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.hubspotemail/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.hubspotfree/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.signaux/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.senal/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.signale/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.sidekickopen/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.sigopn/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.hsmsdd/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*track\\.getsidekick\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*mltrk\\.io/pixel([/?].*)?$",
       "resource-type": [
         "image"
@@ -1552,17 +1222,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*click\\.icptrack\\.com/icp([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*subscriptions\\.indeed\\.com/imgping([/?].*)?$",
       "resource-type": [
         "image"
@@ -1574,29 +1233,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*tracking\\.inflection\\.io/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*infusionsoft\\.com/app/emailOpened([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*pixel\\.adsafeprotected\\.com/",
       "resource-type": [
         "image"
       ]
@@ -1619,17 +1256,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*list-manage\\.com/track/open\\.php([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*expy\\.jp/c/",
       "resource-type": [
         "image"
       ]
@@ -1673,17 +1299,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*help\\.linkedin\\.com/rd/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*em\\.realtime\\.email/service/rte\\?kind=duration",
       "resource-type": [
         "image"
@@ -1696,17 +1311,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*keychron\\.com/_t/open/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*trk\\.klaviyomail\\.com/",
       "resource-type": [
         "image"
       ]
@@ -1740,17 +1344,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*bowtie\\.mailbutler\\.io/tracking/hit/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*mailcastr\\.com/image/",
       "resource-type": [
         "image"
       ]
@@ -1860,17 +1453,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*enews\\.zdnet\\.com/imagelibrary/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*track\\.mdrctr\\.com/track/open/key/",
       "resource-type": [
         "image"
@@ -1959,28 +1541,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*dist\\.nam\\.formspro\\.microsoft\\.com/api/invite/outbound/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*track\\.mixmax\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*mixmax\\.com/api/track/",
       "resource-type": [
         "image"
@@ -2003,29 +1563,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*tm\\.moneyforward\\.com/I/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*e2ma\\.net/track([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.e2ma\\.net/",
       "resource-type": [
         "image"
       ]
@@ -2113,51 +1651,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*track\\.opicle\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*tags\\.bluekai\\.com/site([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*en25\\.com/e/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*dynect\\.net/trk\\.php([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*lifelock\\.custhelp\\.com/rd/",
       "resource-type": [
         "image"
       ]
@@ -2180,17 +1674,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*bm23\\.com/t/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*outmaster\\.co/mailer/index\\.php/campaigns/",
       "resource-type": [
         "image"
       ]
@@ -2245,17 +1728,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*email\\.payback\\.in/a/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*mail\\.payback\\.in/tr/",
       "resource-type": [
         "image"
@@ -2289,40 +1761,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*link\\.datacandy\\.com/i/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*trk\\.paytmemail\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*mlapp\\.flypeach\\.com/mail/prod/receipt/read\\.php\\?id=",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*mag\\.flypeach\\.com/c/",
       "resource-type": [
         "image"
       ]
@@ -2345,28 +1784,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*api\\.nylas\\.com/open([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*playdom\\.com/g([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*upgrade\\.plusgrade\\.com/offer/",
       "resource-type": [
         "image"
       ]
@@ -2476,17 +1893,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*opens\\.responder\\.co\\.il/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*epost\\.rewe\\.de/action/view/",
       "resource-type": [
         "image"
@@ -2542,17 +1948,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*beacon\\.krxd\\.net/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*app\\.relateiq\\.com/t\\.png([/?].*)?$",
       "resource-type": [
         "image"
@@ -2565,17 +1960,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*pixel\\.inbox\\.exacttarget\\.com/pixel\\.gif([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*pardot\\.com/r/",
       "resource-type": [
         "image"
       ]
@@ -2971,17 +2355,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*tracking\\.vcommission\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*verizon\\.com/econtact/ecrm/EmailTracking\\.serv([/?].*)?$",
       "resource-type": [
         "image"
@@ -3027,17 +2400,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*w-mt\\.co/g/rptrcks/comm-smart-app/services/tracking/openTracker([/?].*)?$",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*tracking\\.weareweb\\.in/index\\.php/campaigns/",
       "resource-type": [
         "image"
       ]
@@ -3158,17 +2520,6 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*t\\.yesware\\.com/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*futuresimple\\.com/api/v1/sprite\\.png([/?].*)?$",
       "resource-type": [
         "image"
@@ -3192,17 +2543,6 @@
   {
     "trigger": {
       "url-filter": "^https?://([a-z0-9-]+\\.)*e\\.email\\.consumerreports\\.org/open/",
-      "resource-type": [
-        "image"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*maillist-manage\\.com/clicks/",
       "resource-type": [
         "image"
       ]

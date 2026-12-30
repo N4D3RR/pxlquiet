@@ -28,6 +28,7 @@ cp Sources/ExtensionMain.swift build/main.swift
 "$SWIFT" -swift-version 5 -sdk "$SDK" -target arm64-apple-macos14.0 Tests/CompileRules.swift -framework WebKit -o build/compile-rules
 python3 -B Tests/test_rules.py
 python3 -B Tests/test_expanded.py
+python3 -B Tests/test_reliability.py
 bash test_detector.sh
 "$SWIFT" -O -swift-version 5 -sdk "$SDK" -I "$SDK/usr/include/libxml2" -module-cache-path build/cache Sources/HTMLDetector.swift Sources/MessageInspector.swift Tests/MIMEInspectorTests.swift -lxml2 -o build/mime-tests
 build/mime-tests

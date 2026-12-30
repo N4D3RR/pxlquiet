@@ -1,0 +1,362 @@
+[
+  {
+    "vendor": "365offers.trade",
+    "host": "trk.365offers.trade",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Adobe",
+    "host": "t.info.adobesystems.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Alaska Airlines",
+    "host": "sjv.io",
+    "path": "/i/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Alaska Airlines",
+    "host": "gqco.net",
+    "path": "/i/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Amazon SES",
+    "host": "amazonappservices.com",
+    "path": "/r/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Amobee",
+    "host": "d.turn.com",
+    "path": "/r/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "AWeber",
+    "host": "openrate.aweber.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Cirrus Insight",
+    "host": "tracking.cirrusinsight.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "ClickMeter",
+    "host": "pixel.watch",
+    "path": "/",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Coda",
+    "host": "coda.io",
+    "path": "/logging/ping",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "ConvertKit",
+    "host": "open.convertkit-mail2.com",
+    "path": "/",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Cuenote",
+    "host": "cuenote.jp",
+    "path": "/c/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Cyberimpact",
+    "host": "app.cyberimpact.com",
+    "path": "/footer-image",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Discord",
+    "host": "discord.com",
+    "path": "/api/science/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Dropbox",
+    "host": "dropbox.com",
+    "path": "/l/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Ebsta",
+    "host": "ebsta.com",
+    "path": "/r/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "EveryAction",
+    "host": "click.everyaction.com",
+    "path": "/j/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Evite",
+    "host": "nli.evite.com",
+    "path": "/imp",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "FrontApp",
+    "host": "web.frontapp.com",
+    "path": "/api",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "GetNotify",
+    "host": "email81.com",
+    "path": "/case",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Homeaway",
+    "host": "trk.homeaway.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.hubspotemail",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.hubspotfree",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.signaux",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.senal",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.signale",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.sidekickopen",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.sigopn",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "t.hsmsdd",
+    "path": "",
+    "reason": "incomplete hostname; cannot infer TLD"
+  },
+  {
+    "vendor": "HubSpot",
+    "host": "track.getsidekick.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "iContact",
+    "host": "click.icptrack.com",
+    "path": "/icp",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Inflection",
+    "host": "tracking.inflection.io",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Integral Ad Science",
+    "host": "pixel.adsafeprotected.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Japan Railway",
+    "host": "expy.jp",
+    "path": "/c/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "LinkedIn",
+    "host": "help.linkedin.com",
+    "path": "/rd/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Klaviyo",
+    "host": "trk.klaviyomail.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Mailcastr",
+    "host": "mailcastr.com",
+    "path": "/image/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Mapp",
+    "host": "enews.zdnet.com",
+    "path": "/imagelibrary/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Microsoft",
+    "host": "dist.nam.formspro.microsoft.com",
+    "path": "/api/invite/outbound/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "MixMax",
+    "host": "track.mixmax.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Moneyforward",
+    "host": "tm.moneyforward.com",
+    "path": "/I/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "MyEmma",
+    "host": "t.e2ma.net",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Opicle",
+    "host": "track.opicle.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "tags.bluekai.com",
+    "path": "/site",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "en25.com",
+    "path": "/e/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Oracle",
+    "host": "lifelock.custhelp.com",
+    "path": "/rd/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "OutMaster",
+    "host": "outmaster.co",
+    "path": "/mailer/index.php/campaigns/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "PayBack",
+    "host": "email.payback.in",
+    "path": "/a/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Paystone",
+    "host": "link.datacandy.com",
+    "path": "/i/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Paytm",
+    "host": "trk.paytmemail.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Peach Aviation",
+    "host": "mag.flypeach.com",
+    "path": "/c/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Playdom",
+    "host": "playdom.com",
+    "path": "/g",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Plusgrade",
+    "host": "upgrade.plusgrade.com",
+    "path": "/offer/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Responder.co.il",
+    "host": "opens.responder.co.il",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "beacon.krxd.net",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Salesforce",
+    "host": "pardot.com",
+    "path": "/r/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Vcommission",
+    "host": "tracking.vcommission.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "We Are Web",
+    "host": "tracking.weareweb.in",
+    "path": "/index.php/campaigns/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  },
+  {
+    "vendor": "Yesware",
+    "host": "t.yesware.com",
+    "path": "",
+    "reason": "whole-host rule without independently verified exclusive tracking scope"
+  },
+  {
+    "vendor": "Zoho",
+    "host": "maillist-manage.com",
+    "path": "/clicks/",
+    "reason": "generic path; legitimate image or redirect could share prefix"
+  }
+]

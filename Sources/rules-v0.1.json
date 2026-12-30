@@ -111,7 +111,7 @@
   },
   {
     "trigger": {
-      "url-filter": "^https?://([a-z0-9-]+\\.)*constantcontact\\.com/email/track",
+      "url-filter": "^https?://([a-z0-9-]+\\.)*constantcontact\\.com/email/track([/?].*)?$",
       "resource-type": [
         "image"
       ]

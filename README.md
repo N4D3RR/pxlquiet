@@ -2,9 +2,9 @@
 
 Independent local tracker protection for Apple Mail on macOS, built using Swift and Apple's public MailKit API. No proprietary executable was decompiled; no private Mail APIs are used.
 
-## v0.4.0
+## v0.5.0
 
-- Automatic content blocking remains the same as v0.2: 293 bundled image URL rules, including a localhost-only diagnostic rule. 280 patterns from 215 vendor labels adapted from the BSD-3-Clause legacy tracker list.
+- Automatic content blocking: 233 bundled image URL rules (232 production rules and one localhost-only diagnostic), including 220 adapted patterns from 181 legacy vendor labels. 60 broad or ambiguous patterns are quarantined in `Sources/quarantined-patterns.json`. This deliberately trades some coverage for reduced potential false positives; the remaining endpoints are not all independently validated.
 - Optional file inspector: choose a local `.eml` or decoded UTF-8 `.html` in the host app. It reports matches with catalog rules, possible tiny tracking pixels, and associated catalog labels. It does not modify the source file, connect to the network, automatically access the inbox. Explicitly choosing Record stores local aggregate counts for the 30-day report.
 - Bounded read-only MIME decoder supports common encoded HTML bodies and multipart alternative/mixed/related, but skips recognized signed/encrypted MIME, HTML attachments, ambiguous, malformed, oversized or unsupported input.
 - The host app has sandboxed read-only access to user-selected files. The Mail extension retains its existing sandbox and content-blocker capability only. The optional inspector does not replace Mail's security handler.
@@ -13,9 +13,9 @@ Counts are not measured real-world blocking accuracy. Our privacy goal takes pre
 
 ## Build and installation
 
-Apple Silicon Mac, macOS 14+ and the Command Line Tools. Run `bash build.sh`. Output: `build/PxlQuiet.zip`, signed locally ad hoc. Extract to a non-cloud-synced Applications folder, and enable PxlQuiet Blocker in Mail > Settings > Extensions. Open PxlQuiet itself to use the manual inspector or its embedded synthetic demo. Do not disable Gatekeeper or native Mail privacy settings.
+Apple Silicon Mac, macOS 14+ and the Command Line Tools. Run `bash build.sh`. Output: `build/PxlQuiet.zip`, signed locally ad hoc. Extract to a non-cloud-synced Applications folder, and enable PxlQuiet Blocker in Mail > Settings > Extensions. Open PxlQuiet itself to use the manual inspector or its embedded synthetic demo. Do not disable Gatekeeper or native Mail privacy settings. After installing, updating or re-enabling PxlQuiet, quit Mail normally and reopen it: the rendering configuration can remain stale while Mail is running.
 
-The build runs static URL tests, expanded catalog tests, WebKit compilation, offline detector tests, MIME safety tests, local report tests, local code signature verification and the packaged app self-test. Use `bash test_detector.sh` for the offline HTML detector only.
+The build runs static URL tests, expanded catalog tests, independent synthetic reliability cases, WebKit compilation, offline detector tests, MIME safety tests, local report tests, local code signature verification and the packaged app self-test. Use `bash test_detector.sh` for the offline HTML detector only.
 
 ## Privacy and limitations
 
@@ -31,6 +31,8 @@ MIT for original PxlQuiet code. The underlying tracker-pattern data is adapted f
 
 ## Local integration checks
 
-Run `python3 -B Tests/live_test.py` to create a synthetic EML and serve two test images on 127.0.0.1 for at most four minutes. Open the EML in Mail and, if prompted, load remote content only for this synthetic message. If the normal image loads and no request reaches the tracker endpoint, the test passes. No email account, SMTP, or external network service is used. If neither image arrives, the result is inconclusive.
+Run `python3 -B Tests/live_test.py` to create a synthetic EML and serve three test images (normal image, logo and tracking pixel) on 127.0.0.1 for at most four minutes. Open the EML in Mail and, if prompted, load remote content only for this synthetic message. If the normal image and logo load and no request reaches the tracker endpoint, the enabled control passes. No email account, SMTP, or external network service is used. If either legitimate image is missing, the result is inconclusive.
 
-v0.2 verified on macOS 27.3.1: normal image 1 request; test tracker 0. The v0.3 rules are unchanged. The manual inspector's embedded demo is tested by the build using the actual packaged executable; expected one catalog match and one suspected pixel. See [design review](docs/design-review.md) and [changelog](CHANGELOG.md).
+For a disabled-extension control, use `python3 -B Tests/live_test.py --expect allowed --timeout 30` and restore the extension immediately afterward, then quit and reopen Mail. A passing disabled control requires all three requests. Keep Apple Mail Privacy Protection unchanged.
+
+v0.4 verified on macOS 27.3.1: enabled normal 1, tracker 0; disabled normal 1, tracker 1. v0.5 verified: enabled normal=1, logo=1, tracker=0; disabled 1/1/1. Immediate re-enable AND a delayed retry still produced 1/1/1; a normal quit and reopen restored 1/1/0. Mail was left running with the extension enabled. These are local rendering tests, not tests of Apple proxy traffic. The manual inspector's embedded demo is tested by the build using the actual packaged executable; expected one catalog match and one suspected pixel. See [design review](docs/design-review.md) and [changelog](CHANGELOG.md).

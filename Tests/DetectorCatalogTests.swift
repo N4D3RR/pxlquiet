@@ -5,7 +5,7 @@ import Foundation
     let rulesData=try Data(contentsOf:URL(fileURLWithPath:"Sources/rules.json"))
     let catData=try Data(contentsOf:URL(fileURLWithPath:"Sources/catalog.json"))
     let rules=try DetectorCatalog.load(rules:rulesData,catalog:catData)
-    guard rules.count==292 else {fatalError("Expected 292 production image rules excluding localhost diagnostic")}
+    guard rules.count==232 else {fatalError("Expected 232 production image rules excluding localhost diagnostic")}
     let d=HTMLDetector(rules:rules)
     let cases: [(String,Int,Int)] = [
       (#"<img src='https://github.com/notifications/beacon/x.gif'>"#,1,0),
@@ -13,6 +13,8 @@ import Foundation
       (#"<img src='https://github.com.evil.example/notifications/beacon/x.gif'>"#,0,0),
       (#"<img src='https://github.com@evil.example/notifications/beacon/x.gif'>"#,0,0),
       (#"<img src='https://github.com/images/logo.png' width=300 height=80>"#,0,0),
+      (#"<img src='https://track.mixmax.com/assets/logo.png' width=300 height=80>"#,0,0),
+      (#"<img src='https://web.frontapp.com/api/images/avatar.png' width=300 height=80>"#,0,0),
       (#"<img src='https://neutral.example/a' width=50 height=50><img src='https://neutral.example/a' width=1 height=1>"#,0,1),
       (#"<img src='https://neutral.example/a' width=1 height=1 style='width:80px!important;width:1px'>"#,0,0),
       (#"<img src='https://neutral.example/a' width=1 height=1 style='width: 1%;'>"#,0,0),

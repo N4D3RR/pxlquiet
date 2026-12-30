@@ -41,3 +41,23 @@ The optional path is a user-selected read-only .eml/.html file inspector. It ana
 ## Phase 4 outcome: opt-in manual report
 
 The report is intentionally not an automatic inbox-wide log. It stores only aggregate UTC day counters and vendor labels, plus a local keyed HMAC of raw selected file bytes for 30-day deduplication. The HMAC is pseudonymous; exports that change bytes can count separately. No raw email or identifier metadata is stored. Expiration occurs on app open/use; no background process, network permission, App Group, or message security handler is added. A corrupted report is not silently reset, and a visible erase action removes the report and key. The sandboxed host's additional file permission remains user-selected read-only. Report tests use synthetic data and temporary files, never the active user report.
+
+## Phase 5: reliability and rendering controls
+
+Reviewed all 280 legacy catalog patterns for URL scope; 60 are quarantined by deterministic criteria, including whole-host matches without independent proof of exclusive tracking, incomplete hostnames, general redirect paths, API paths and image libraries. The generator retains the original inputs and records a reason per quarantined row. This is a conservative scope review, not live verification of 280 vendor endpoints. The 220 retained legacy patterns and 12 starter rules (one tightened) remain hypotheses; short explicit tracking paths such as `/o/` and `/I0/` remain for compatibility. Quarantine may increase false negatives. The 34 new invented URL cases demonstrate potential false positives without contacting those domains, and test that known fixture matches and link navigation remain unchanged.
+
+A/B test of 0.4.0 in Apple Mail, macOS 27.3.1, 30 December 2026: enabled normal=1, tracker=0; disabled normal=1, tracker=1; restored enabled status immediately. Only a local synthetic EML, unique nonce and loopback server were used. No mail account was read or modified, no native privacy settings changed.
+
+Apple [MEContentBlocker](https://developer.apple.com/documentation/mailkit/mecontentblocker) applies at display time; [Mail Privacy Protection](https://support.apple.com/en-euro/guide/mail/mlhlp1205/mac) may privately prefetch content on receipt. The local EML test does not exercise that remote pipeline. Retain native protection; never equate the local rendering result with prevention of all tracking. AWS [SES tracking documentation](https://docs.aws.amazon.com/ses/latest/dg/configure-custom-open-click-domains.html) identifies the awstrack.me tracking domains and explains custom domains; it does not certify every retained URL path.
+
+### v0.5 actual Apple Mail test
+
+| State | Ordinary image | Logo | Tracker | Result |
+|---|---:|---:|---:|---|
+| Enabled, registered version 0.5.0 | 1 | 1 | 0 | pass |
+| Disabled | 1 | 1 | 1 | pass (positive control) |
+| Re-enabled without restarting Mail | 1 | 1 | 1 | fail |
+| Re-enabled, delayed retry | 1 | 1 | 1 | fail |
+| Re-enabled, normal quit and reopen | 1 | 1 | 0 | pass |
+
+The enabled registration flag alone was not sufficient: Mail retained a stale rendering configuration after toggling the extension. The installation/re-enable instructions now explicitly require a normal Mail restart. PxlQuiet 0.5.0 was left enabled, tested after restart. The 34 new URL checks and all existing unit/MIME/report checks, WebKit compilation, signature verification and packaged host self-test passed. No native Mail privacy setting was changed. Do not claim that the extension blocks Apple's remote prefetches, or that the synthetic image URLs establish current provider endpoint coverage.

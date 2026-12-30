@@ -2,6 +2,13 @@
 
 Versioning: MAJOR.MINOR.PATCH (SemVer). In the 0.x series, releases are experimental; increment minor for a new compatible capability, patch for a correction, and only tag a release after checks pass.
 
+## 0.5.0 - 2026-12-30
+- Quarantine 60 whole-host, incomplete-hostname and ambiguous path rules; keep 232 production rules plus a loopback probe.
+- Tighten the Constant Contact endpoint boundary; add 34 independent synthetic URL checks.
+- Make the live test distinguish enabled/disabled controls and return a failure status when expectations are not met.
+- Document a normal Mail restart after installing/updating/re-enabling: toggling alone can leave a stale rendering configuration.
+- No new capabilities or access to mail accounts.
+
 ## 0.4.0 - 2026-12-30
 - Optional 30-day aggregate report for manually recorded inspections.
 - Keyed exact-file deduplication, expiry, corrupt-file protection and user-controlled deletion.
