@@ -1,0 +1,8 @@
+.DS_Store
+build/
+Tests/PxlQuiet-Test.eml
+Tests/live-test-result.json
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
