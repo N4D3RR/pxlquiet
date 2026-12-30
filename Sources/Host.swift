@@ -1,9 +1,20 @@
 
 import AppKit
 import UniformTypeIdentifiers
+import MailKit
 
 @main
 struct PxlQuietHost {
+    static let restartGuidance = "Dopo aver attivato o riattivato PxlQuiet in Mail > Impostazioni > Estensioni, esci completamente da Mail (⌘Q) e riaprilo. La semplice spunta non garantisce che le regole siano già applicate."
+    static let extensionIdentifier = "it.nader.pxlquiet.blocker"
+
+    @MainActor static func requestRuleReload() {
+        // Request only the declared content rules, never reload real visible emails.
+        MEExtensionManager.reloadContentBlocker(withIdentifier: extensionIdentifier, completionHandler: nil)
+        // Always show restart instructions even if Mail throttles or never answers.
+        show("Riavvio di Mail richiesto", restartGuidance)
+    }
+
     @MainActor static func main() {
         let bundle=Bundle.main
         guard let rulesURL=bundle.url(forResource:"rules",withExtension:"json"),
@@ -30,7 +41,8 @@ struct PxlQuietHost {
                 try testStore.clear()
                 guard try testStore.summary().inspected==0 else {print("FAIL: packaged erase");exit(1)}
             } catch {print("FAIL: packaged report storage");exit(1)}
-            print("PASS: packaged app demo and opt-in report dedup/erase")
+            guard restartGuidance.contains("⌘Q"),restartGuidance.contains("riaprilo") else {print("FAIL: restart guidance");exit(1)}
+            print("PASS: packaged app demo, opt-in report dedup/erase and restart guidance")
             return
         }
         let store=LocalReportStore.standard()
@@ -40,11 +52,12 @@ struct PxlQuietHost {
         app.activate(ignoringOtherApps:true)
         while true {
             let alert=NSAlert()
-            alert.messageText="PxlQuiet 0.5"
-            alert.informativeText="Protezione automatica: \(rules.count) regole locali in Apple Mail.\n\nIspettore facoltativo: analizza un file .eml o .html che scegli tu, senza connessioni o modifica del messaggio. Solo se scegli Registra viene salvato un conteggio locale per il report di 30 giorni. Rilevamenti stimati, non eventi di blocco. I messaggi firmati o cifrati riconosciuti non vengono analizzati."
+            alert.messageText="PxlQuiet 0.5.1"
+            alert.informativeText="Protezione automatica: \(rules.count) regole locali in Apple Mail.\n\n\(restartGuidance)\n\nIspettore facoltativo: analizza un file .eml o .html che scegli tu, senza connessioni o modifica del messaggio. Solo se scegli Registra viene salvato un conteggio locale per il report di 30 giorni. Rilevamenti stimati, non eventi di blocco. I messaggi firmati o cifrati riconosciuti non vengono analizzati."
             alert.addButton(withTitle:"Analizza file…")
             alert.addButton(withTitle:"Report 30 giorni")
             alert.addButton(withTitle:"Prova la demo")
+            alert.addButton(withTitle:"Riapplica blocchi…")
             alert.addButton(withTitle:"Chiudi")
             switch alert.runModal() {
             case .alertFirstButtonReturn:
@@ -72,6 +85,8 @@ struct PxlQuietHost {
             case .alertThirdButtonReturn:
                 if let demoURL,let bytes=try? Data(contentsOf:demoURL) {display(inspector.inspect(bytes))}
                 else {show("Demo non disponibile","Il file dimostrativo non è disponibile.")}
+            case NSApplication.ModalResponse(rawValue:1003):
+                requestRuleReload()
             default:return
             }
         }

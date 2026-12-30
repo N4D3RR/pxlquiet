@@ -2,6 +2,11 @@
 
 Versioning: MAJOR.MINOR.PATCH (SemVer). In the 0.x series, releases are experimental; increment minor for a new compatible capability, patch for a correction, and only tag a release after checks pass.
 
+## 0.5.1 - 2026-12-30
+- Add persistent quit-and-reopen guidance and the explicit Riapplica blocchi button in the host app.
+- Use the public MailKit content-rule reload request, without reloading real messages or automatically quitting Mail.
+- No new background service, access permissions or rule changes.
+
 ## 0.5.0 - 2026-12-30
 - Quarantine 60 whole-host, incomplete-hostname and ambiguous path rules; keep 232 production rules plus a loopback probe.
 - Tighten the Constant Contact endpoint boundary; add 34 independent synthetic URL checks.

@@ -61,3 +61,9 @@ Apple [MEContentBlocker](https://developer.apple.com/documentation/mailkit/mecon
 | Re-enabled, normal quit and reopen | 1 | 1 | 0 | pass |
 
 The enabled registration flag alone was not sufficient: Mail retained a stale rendering configuration after toggling the extension. The installation/re-enable instructions now explicitly require a normal Mail restart. PxlQuiet 0.5.0 was left enabled, tested after restart. The 34 new URL checks and all existing unit/MIME/report checks, WebKit compilation, signature verification and packaged host self-test passed. No native Mail privacy setting was changed. Do not claim that the extension blocks Apple's remote prefetches, or that the synthetic image URLs establish current provider endpoint coverage.
+
+### v0.5.1 restart guidance
+
+Apple's public `MEExtensionManager.reloadContentBlocker(withIdentifier:completionHandler:)` requests a content-rule reload; the SDK header says Mail may throttle it. The host displays an explicit normal quit-and-reopen warning on launch and on the Riapplica blocchi button. The button requests reload but does not claim that it succeeded, and never invokes `reloadVisibleMessages`. No documented enable/disable callback is exposed to the host, so the app does not claim to intercept Mail Settings toggles or present notifications while the host is closed. No background watcher, private API, database access or new entitlement.
+
+Actual 0.5.1 local Mail rendering check after update: initial launch inconclusive (0/0/0); once Mail had started, a fresh synthetic EML returned normal=1, logo=1, tracker=0. Production rules byte-for-byte unchanged. No native Mail privacy settings were changed.

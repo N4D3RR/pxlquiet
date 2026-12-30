@@ -2,7 +2,7 @@
 
 Independent local tracker protection for Apple Mail on macOS, built using Swift and Apple's public MailKit API. No proprietary executable was decompiled; no private Mail APIs are used.
 
-## v0.5.0
+## v0.5.1
 
 - Automatic content blocking: 233 bundled image URL rules (232 production rules and one localhost-only diagnostic), including 220 adapted patterns from 181 legacy vendor labels. 60 broad or ambiguous patterns are quarantined in `Sources/quarantined-patterns.json`. This deliberately trades some coverage for reduced potential false positives; the remaining endpoints are not all independently validated.
 - Optional file inspector: choose a local `.eml` or decoded UTF-8 `.html` in the host app. It reports matches with catalog rules, possible tiny tracking pixels, and associated catalog labels. It does not modify the source file, connect to the network, automatically access the inbox. Explicitly choosing Record stores local aggregate counts for the 30-day report.
@@ -13,7 +13,7 @@ Counts are not measured real-world blocking accuracy. Our privacy goal takes pre
 
 ## Build and installation
 
-Apple Silicon Mac, macOS 14+ and the Command Line Tools. Run `bash build.sh`. Output: `build/PxlQuiet.zip`, signed locally ad hoc. Extract to a non-cloud-synced Applications folder, and enable PxlQuiet Blocker in Mail > Settings > Extensions. Open PxlQuiet itself to use the manual inspector or its embedded synthetic demo. Do not disable Gatekeeper or native Mail privacy settings. After installing, updating or re-enabling PxlQuiet, quit Mail normally and reopen it: the rendering configuration can remain stale while Mail is running.
+Apple Silicon Mac, macOS 14+ and the Command Line Tools. Run `bash build.sh`. Output: `build/PxlQuiet.zip`, signed locally ad hoc. Extract to a non-cloud-synced Applications folder, and enable PxlQuiet Blocker in Mail > Settings > Extensions. Open PxlQuiet itself to use the manual inspector or its embedded synthetic demo. Do not disable Gatekeeper or native Mail privacy settings. After installing, updating or re-enabling PxlQuiet, quit Mail normally and reopen it: the rendering configuration can remain stale while Mail is running. The host app displays this instruction and provides **Riapplica blocchi…**, which asks MailKit to reload the extension content rules and explicitly requires a Mail restart; it does not force quit Mail or reload visible messages. MailKit does not expose a documented extension enable/disable notification to the host app, so PxlQuiet cannot promise an automatic popup at the moment the user toggles the checkbox in Mail Settings when the host is closed.
 
 The build runs static URL tests, expanded catalog tests, independent synthetic reliability cases, WebKit compilation, offline detector tests, MIME safety tests, local report tests, local code signature verification and the packaged app self-test. Use `bash test_detector.sh` for the offline HTML detector only.
 

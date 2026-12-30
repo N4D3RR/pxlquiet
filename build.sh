@@ -21,7 +21,7 @@ cp Sources/THIRD_PARTY_LICENSES.txt "$APP/Contents/Resources/"
 cp Sources/catalog.json "$APP/Contents/Resources/"
 cp Sources/rules.json "$APP/Contents/Resources/"
 cp Tests/InspectorDemo.eml "$APP/Contents/Resources/"
-"$SWIFT" -swift-version 5 -parse-as-library -sdk "$SDK" -target arm64-apple-macos14.0 -module-name PxlQuietHost -I "$SDK/usr/include/libxml2" -O Sources/Host.swift Sources/HTMLDetector.swift Sources/DetectorCatalog.swift Sources/MessageInspector.swift Sources/LocalReportStore.swift -lxml2 -framework CryptoKit -framework AppKit -o "$APP/Contents/MacOS/PxlQuiet"
+"$SWIFT" -swift-version 5 -parse-as-library -sdk "$SDK" -target arm64-apple-macos14.0 -module-name PxlQuietHost -I "$SDK/usr/include/libxml2" -O Sources/Host.swift Sources/HTMLDetector.swift Sources/DetectorCatalog.swift Sources/MessageInspector.swift Sources/LocalReportStore.swift -lxml2 -framework CryptoKit -framework AppKit -framework MailKit -o "$APP/Contents/MacOS/PxlQuiet"
 # Link the extension with the Foundation entry point, rather than a standalone app main.
 cp Sources/ExtensionMain.swift build/main.swift
 "$SWIFT" -swift-version 5 -sdk "$SDK" -target arm64-apple-macos14.0 -module-name PxlQuietBlocker Sources/Blocker.swift build/main.swift -framework Foundation -framework MailKit -Xlinker -e -Xlinker _NSExtensionMain -o "$EXT/Contents/MacOS/PxlQuietBlocker"
