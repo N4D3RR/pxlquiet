@@ -1,0 +1,35 @@
+# PxlQuiet: adversarial design review
+
+30 December 2026. Scope: v0.2 blocker and proposed detector/report. Production extension remains content-block-only. The feature branch contains an offline analysis tool only.
+
+## Decisions and risk register
+
+| Assumption to challenge | Risk | Decision / acceptance gate |
+| --- | --- | --- |
+| 293 rules means 293 active trackers | False confidence; 280 patterns from 215 legacy vendor labels, including 27 host-only and 43 very short path prefixes. Vendors change endpoints. | Publish rule and catalog counts only. Review broad entries against synthetic legitimate-image cases and public evidence before public release; prefer narrow endpoint rules. Never describe a rule match as a verified tracking event. |
+| A passing Mail test proves full protection | One loopback fixture demonstrates one prevented request while another loaded. It doesn't establish recall, Apple proxy traffic, or iOS coverage. Generated matching cases show consistency, not independent efficacy. | Keep Apple Mail Privacy Protection enabled. Repeat test with blocker on/off using only a synthetic message and controlled server; add independent fixtures, proxy cases, and measure false positives and true negatives. |
+| Unknown 1x1 image equals tracking | Spacers, transparent layout and legitimate images can be tiny; trackers can be large, hidden, CSS backgrounds or use srcset and custom domains. | Classify as **suspected** only when both dimensions are explicitly 0/1; exclude obvious spacers, inline/cid and non-HTTP resources. Do not remove or block unknowns automatically yet. |
+| Parse email HTML with regex | HTML is malformed, encoded and hostile; regex can misparse quoted attributes, comments or duplicate tags. Raw MIME is not HTML. | Use system libxml2 tolerant HTML parser with no network, no rendering, input/node/image caps, URL bounds and tests. Accept only decoded UTF-8 HTML explicitly chosen for the offline tool. No MIME extraction or rewriting until using a tested MIME parser and demonstrating byte preservation. |
+| Dynamic block plus statistics has no extra access | MEContentBlocker supplies rules only, without an actual per-request blocking callback; its rendering-time rules don't observe Apple's background privacy proxy. | Count catalog matches/suspected elements, not requests blocked. No capture, background network monitoring or email database access. |
+| A security extension is just another content blocker | MEMessageSecurityHandler participates in inbound decoding and outbound signing/encryption. Mail can decode repeatedly, and the active security extension affects other security tools. Altering raw MIME can break signed/encrypted messages and attachments. | Do not install/enable a security handler at this stage. Prefer optional per-message warning with original data unchanged if the public API supports safe fallback. Test signed/encrypted MIME, rendering, attachments, sending and compatibility in isolated synthetic setup. If safety cannot be established, retain block-only + manual inspector. |
+| A 30-day report must store email metadata | Email addresses, subjects, IDs or tracking URLs are personal data; duplication on repeated decode inflates results. | Future report retains only local per-day aggregated matched-vendor labels and suspected counts. No message bodies, URLs, subject, sender, IP, network. Opt-in and clear/delete function; 30-day expiry. Dedup needs a privacy-preserving strategy and explicit disclosure; App Group and signing compatibility must be verified before cross-process storage. |
+| Link cleaning is harmless | Removing query parameters can break login, signed URLs, ticket and unsubscribe links. | No automatic URL rewriting or redirect resolution. If added, offer user-initiated preview/copy with minimal safe rules; preserve signed, unknown and unsubscribe links. |
+| Small app means cheap runtime | Code size is not memory or CPU usage. Per-message matching over hundreds of patterns can delay Mail. | Bound inputs to 2 MB, 50k nodes, 2k images, 8192-byte URL; stop early and report incomplete; benchmark on synthetic inputs. Avoid extra always-running processes, dependencies and network calls. |
+| Local build proves App Store/public release compliance | Ad-hoc signing on one Mac is not notarization, developer signing, review or license clearance. Legacy list provenance includes contributions referenced by upstream. | No public repo or distribution until checking source/license provenance (including referenced third-party list), name/trademark, Apple developer/distribution requirements and security/privacy disclosure. Preserve BSD notice for adapted data; MIT applies only to original PxlQuiet code. |
+
+## Phase 3 acceptance criteria
+
+1. Offline detector consumes bounded decoded UTF-8 HTML supplied explicitly by the caller, without mail accounts, filesystem enumeration, persistence or network requests. It does not render or execute HTML.
+2. Catalog matches and heuristic suspicions are separate. Output contains only counts and labels from the catalog, and an incomplete flag. No raw tracker URLs are returned.
+3. Reject non-HTTP, credential-bearing URLs; ignore inert script/style/template subtrees. Test malformed tags, entity decoding, protocol relative URLs, spoofed domains, styles, spacers, deduplication and caps.
+4. Production v0.2 remains unchanged; no app install, no security handler, no Mail setting changes.
+5. Next integration go/no-go: safe MIME parsing with signed/encrypted bypass and preservation; benchmark per-message performance; user approves local analysis scope; use an opt-in analysis mode only, test against synthetic messages before regular use. If no safe integration, do not sacrifice core privacy or message integrity for feature parity.
+
+## Sources: platform constraints
+
+- Apple MailKit content-blocker API: https://developer.apple.com/documentation/mailkit/mecontentblocker
+- Apple decoder: https://developer.apple.com/documentation/mailkit/memessagedecoder/decodedmessage(formessagedata:)
+- Apple message security handler: https://developer.apple.com/documentation/mailkit/memessagesecurityhandler
+- Apple encoder: https://developer.apple.com/documentation/mailkit/memessageencoder
+- Apple Mail Privacy Protection and background content download: https://support.apple.com/en-euro/guide/mail/mlhlp1205/mac
+- Upstream tracker list attribution: Sources/THIRD_PARTY_LICENSES.txt

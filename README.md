@@ -29,3 +29,7 @@ MIT for original PxlQuiet code. The underlying tracker-pattern data is adapted f
 Run `python3 -B Tests/live_test.py` to create a synthetic EML and serve two test images on 127.0.0.1 for at most four minutes. Open the EML in Mail and, if prompted, load remote content only for this synthetic message. If the normal image loads and no request reaches the tracker endpoint, the test passes. No email account, SMTP, or external network service is used. If neither image arrives, the result is inconclusive. The temporary EML and test results are ignored by Git.
 
 Verified on macOS 27.3.1: both releases compiled on Apple Silicon using Command Line Tools, and v0.2 passed 312 synthetic URL/resource checks and a live local Mail fixture (normal image: 1 request; test tracker: 0). This is not a guarantee of all tracker blocking.
+
+## Experimental detector (feature branch only)
+
+Run `bash test_detector.sh` to compile the offline prototype and test against synthetic HTML. Inspect a decoded UTF-8 HTML file you explicitly choose with `build/pxlquiet-inspect Sources/rules.json Sources/catalog.json path/to/decoded.html`. The output is detection counts, not measured network blocks. No raw messages, MIME decoding, Mail integration or report persistence is enabled. See [design review](docs/design-review.md) for risks and release gates.
