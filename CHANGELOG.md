@@ -2,7 +2,7 @@
 
 Versioning: MAJOR.MINOR.PATCH (SemVer). In the 0.x series, releases are experimental; increment minor for a new compatible capability, patch for a correction, and only tag a release after checks pass.
 
-## 0.3.0 (candidate)
+## 0.3.0 - 2026-12-30
 - Offline HTML detector and catalog attribution with explicit suspected-vs-matched counts.
 - Optional AppKit EML/HTML inspector with read-only, user-selected file access.
 - Bounded common MIME parsing, protected-message bypass and packaged demo.
