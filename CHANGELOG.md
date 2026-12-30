@@ -2,6 +2,11 @@
 
 Versioning: MAJOR.MINOR.PATCH (SemVer). In the 0.x series, releases are experimental; increment minor for a new compatible capability, patch for a correction, and only tag a release after checks pass.
 
+## 0.5.3 - 2026-12-30
+- Public project name PxlQuiet and complete upstream license notices in every historical source release.
+- Source-only release; locally built app and extension remain sandboxed and ad-hoc signed.
+- No change to production tracker rules or functionality.
+
 ## 0.5.2 - 2026-12-30
 - Add a static restart reminder to the extension display name (PxlQuiet (riapri Mail)).
 - No changes to permissions or rules.

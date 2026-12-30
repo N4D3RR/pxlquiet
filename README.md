@@ -2,7 +2,7 @@
 
 Independent local tracker protection for Apple Mail on macOS, built using Swift and Apple's public MailKit API. No proprietary executable was decompiled; no private Mail APIs are used.
 
-## v0.5.2
+## v0.5.3
 
 - Automatic content blocking: 233 bundled image URL rules (232 production rules and one localhost-only diagnostic), including 220 adapted patterns from 181 legacy vendor labels. 60 broad or ambiguous patterns are quarantined in `Sources/quarantined-patterns.json`. This deliberately trades some coverage for reduced potential false positives; the remaining endpoints are not all independently validated.
 - Optional file inspector: choose a local `.eml` or decoded UTF-8 `.html` in the host app. It reports matches with catalog rules, possible tiny tracking pixels, and associated catalog labels. It does not modify the source file, connect to the network, automatically access the inbox. Explicitly choosing Record stores local aggregate counts for the 30-day report.
@@ -10,6 +10,10 @@ Independent local tracker protection for Apple Mail on macOS, built using Swift 
 - The host app has sandboxed read-only access to user-selected files. The Mail extension retains its existing sandbox and content-blocker capability only. The optional inspector does not replace Mail's security handler.
 
 Counts are not measured real-world blocking accuracy. Our privacy goal takes precedence over replicating every feature of other products. There is no automatic rewriting of messages, click tracking removal, unknown tracker blocking or inbox-wide reporting. The 30-day report covers explicitly recorded manual inspections only, not blocked network requests.
+
+## Release history
+
+Before public release, the private development history was normalized to use the current project name and to include complete upstream license notices in the historical source versions. Commit IDs changed, while the original chronology, author metadata, tags and version numbers were retained. Historical live Mail observations were made on the private prototype before the name normalization; they establish its rendering behavior, not a new live integration test of the renamed app. No proprietary executable was copied or decompiled.
 
 ## Build and installation
 
@@ -27,7 +31,7 @@ After inspecting a supported file, choose Record in the report. The host app sto
 
 ## License
 
-MIT for original PxlQuiet code. The underlying tracker-pattern data is adapted from legacy MailTrackerBlocker (BSD-3-Clause), which credits Simplify (BSD-3-Clause) and the HEY tracker list (MIT). Third-party notices and terms remain applicable to the adapted data, including generated rules and catalog files; see [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.txt](Sources/THIRD_PARTY_LICENSES.txt). MailKit and macOS are Apple technologies; this project is not affiliated with Apple. Public distribution is pending verification.
+MIT for original PxlQuiet code. The underlying tracker-pattern data is adapted from legacy MailTrackerBlocker (BSD-3-Clause), which credits Simplify (BSD-3-Clause) and the HEY tracker list (MIT). Third-party notices and terms remain applicable to the adapted data, including generated rules and catalog files; see [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.txt](Sources/THIRD_PARTY_LICENSES.txt). MailKit and macOS are Apple technologies; this project is not affiliated with Apple. The repository distributes source code only. Locally built archives are ad-hoc signed, not Developer ID signed or notarized. Do not treat them as ready-to-distribute binaries. PxlQuiet uses new app and extension identifiers. If you have an earlier private prototype installed, disable its extension before enabling PxlQuiet. Its optional local report stays in its original sandbox; migration is not automatic.
 
 ## Local integration checks
 
