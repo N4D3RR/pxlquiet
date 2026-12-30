@@ -2,7 +2,7 @@
 
 Independent local tracker protection for Apple Mail on macOS, built using Swift and Apple's public MailKit API. No proprietary executable was decompiled; no private Mail APIs are used.
 
-## v0.4.0 (candidate)
+## v0.4.0
 
 - Automatic content blocking remains the same as v0.2: 293 bundled image URL rules, including a localhost-only diagnostic rule. 280 patterns from 215 vendor labels adapted from the BSD-3-Clause legacy tracker list.
 - Optional file inspector: choose a local `.eml` or decoded UTF-8 `.html` in the host app. It reports matches with catalog rules, possible tiny tracking pixels, and associated catalog labels. It does not modify the source file, connect to the network, automatically access the inbox. Explicitly choosing Record stores local aggregate counts for the 30-day report.
